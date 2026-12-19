@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roadmap de game designer</title>
+<meta name="claude:search" content="Roadmap interactivo para convertirse en game designer, al estilo roadmap.sh: seis fases a lo largo de doce meses con temas esenciales, recomendados y opcionales. Cada tema se abre para ver qué aprender, cómo practicarlo y un recurso, y se puede marcar como dominado para seguir el progreso. Fondo cobalto, nodos amarillos y coral como un árbol de habilidades de videojuego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1233);--ink:light-dark(#111633,#eef0ff);--soft:light-dark(#5a607e,#a9aed0);--line:light-dark(#111633,#c9cdf2);--cob:light-dark(#2342d6,#1b2f9e);--yel:#ffd23f;--cor:#ff6b57;--card:light-dark(#ffffff,#161c48);--muted:light-dark(#eef0fb,#1d2458)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.05;margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--cor);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-bottom:18px}.nav a{color:#fff;min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+.top{background:var(--cob);color:#fff}
+.top h1{font-size:clamp(34px,5.5vw,52px);font-weight:800;max-width:16ch}
+.top p{max-width:62ch;margin:14px 0 0;color:#dfe4ff;font-size:17px}
+.meter{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+.bar{flex:1 1 260px;height:16px;background:#ffffff33;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--yel);border-radius:99px;transition:width .4s}
+.big{font-size:40px;font-weight:800;line-height:1}
+.big small{font-size:16px;font-weight:500;color:#dfe4ff;margin-left:6px}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:20px;font-size:14px;color:#dfe4ff}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend b{width:18px;height:18px;border-radius:5px;border:2px solid #111633;display:inline-block}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.filters button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid #ffffff66;background:transparent;color:#fff;cursor:pointer;font-weight:500}
+.filters button[aria-pressed=true]{background:#fff;color:var(--cob);border-color:#fff}
+</style>
+<header class="top band">
+  <div class="wrap">
+    <nav class="nav" aria-label="Páginas"><a href="index.html">← Inicio</a><a href="plan.html">Plan de estudio</a></nav>
+    <h1>Roadmap de game designer</h1>
+    <p>Todo lo que hace falta para trabajar como diseñador de juegos en un estudio, ordenado en seis fases para unos doce meses a razón de dos horas diarias. Toca cualquier tema para ver qué aprender, cómo practicarlo y por dónde empezar, y márcalo cuando lo domines.</p>
+    <div class="meter">
+      <div class="big" id="pct">0%<small id="cnt">0 de 0 temas</small></div>
+      <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+    </div>
+    <div class="legend">
+      <span><b style="background:var(--cor)"></b>Esencial</span>
+      <span><b style="background:var(--yel)"></b>Recomendado</span>
+      <span><b style="background:#fff"></b>Opcional</span>
+      <span><b style="background:#fff;border-style:dashed"></b>Ya tienes experiencia</span>
+    </div>
+    <div class="filters" role="group" aria-label="Filtrar temas">
+      <button id="f-all" aria-pressed="true" data-f="all">Todos</button>
+      <button id="f-ess" aria-pressed="false" data-f="ess">Solo esenciales</button>
+      <button id="f-todo" aria-pressed="false" data-f="todo">Pendientes</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.map{position:relative}
+.phase{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px;position:relative;padding-bottom:40px}
+.phase:last-child{padding-bottom:0}
+.phase::before{content:"";position:absolute;left:27px;top:56px;bottom:0;width:4px;background:var(--cob);border-radius:4px}
+.phase:last-child::before{display:none}
+.num{width:56px;height:56px;border-radius:50%;background:var(--cob);color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px;border:4px solid var(--bg);box-shadow:0 0 0 3px var(--cob)}
+.ph-head{padding-top:6px}
+.ph-head h2{font-size:clamp(24px,3.2vw,32px);font-weight:800}
+.ph-head .when{display:inline-block;margin-top:8px;font-size:14px;font-weight:500;color:var(--cob);background:var(--muted);padding:4px 10px;border-radius:99px}
+:root[data-theme=dark] .ph-head .when{color:#c9d2ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ph-head .when{color:#c9d2ff}}
+.ph-head p{margin:10px 0 0;color:var(--soft);max-width:66ch}
+.ph-bar{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:14px;color:var(--soft)}
+.ph-bar div{width:160px;height:8px;border-radius:99px;background:var(--muted);overflow:hidden}
+.ph-bar i{display:block;height:100%;background:var(--cor)}
+.nodes{grid-column:2;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px;margin-top:20px}
+.node{position:relative;text-align:left;min-height:64px;padding:12px 44px 12px 14px;border:2.5px solid #111633;border-radius:10px;background:#fff;color:#111633;cursor:pointer;font-weight:500;line-height:1.3;box-shadow:0 4px 0 #111633;transition:transform .12s,box-shadow .12s}
+.node:hover{transform:translateY(-2px);box-shadow:0 6px 0 #111633}
+.node:active{transform:translateY(2px);box-shadow:0 2px 0 #111633}
+.node.ess{background:var(--cor)}
+.node.rec{background:var(--yel)}
+.node.has{border-style:dashed}
+.node small{display:block;font-weight:400;font-size:13px;margin-top:3px;opacity:.8}
+.node .ck{position:absolute;right:12px;top:50%;translate:0 -50%;width:22px;height:22px;border-radius:50%;border:2.5px solid #111633;background:#fff}
+.node.done{opacity:.55}
+.node.done .ck{background:#111633}
+.node.done .ck::after{content:"";position:absolute;left:5px;top:1px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;rotate:45deg}
+.node.done .t{text-decoration:line-through}
+.hide{display:none}
+</style>
+<main class="band">
+  <div class="wrap map" id="map"></div>
+</main>
+
+<style>
+.books{background:var(--muted)}
+.books h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+.books>div>p{color:var(--soft);margin:10px 0 0;max-width:62ch}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin-top:22px}
+.book{background:var(--card);border-radius:10px;padding:16px 16px 16px 20px;border-left:10px solid var(--cob)}
+.book:nth-child(3n+2){border-left-color:var(--cor)}
+.book:nth-child(3n){border-left-color:var(--yel)}
+.book b{display:block;font-size:17px;line-height:1.25}
+.book span{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+.book em{display:block;font-style:normal;font-size:14px;margin-top:8px}
+</style>
+<section class="books band">
+  <div class="wrap">
+    <h2>La estantería mínima</h2>
+    <p>Si solo lees ocho cosas este año, que sean estas, más o menos en este orden.</p>
+    <div class="shelf" id="shelf"></div>
+  </div>
+</section>
+
+<style>
+dialog{width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);border:3px solid #111633;border-radius:14px;padding:0;background:var(--card);color:var(--ink);box-shadow:0 8px 0 #111633}
+dialog::backdrop{background:#0d123399}
+.dh{padding:20px 22px 16px;background:var(--cob);color:#fff}
+.dh .tag{display:inline-block;font-size:13px;font-weight:500;padding:3px 10px;border-radius:99px;background:#fff;color:#111633;margin-bottom:10px}
+.dh h3{font-size:28px;font-weight:800}
+.dh .ph{font-size:14px;color:#dfe4ff;margin-top:6px}
+.db{padding:18px 22px 22px}
+.db h4{margin:16px 0 4px;font-size:14px;color:var(--soft);font-weight:500}
+.db h4:first-child{margin-top:0}
+.db p{margin:0}
+.db .exp{background:var(--muted);border-radius:8px;padding:10px 12px;margin-top:14px;font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.acts button{min-height:44px;padding:0 18px;border-radius:10px;border:2.5px solid #111633;font-weight:700;cursor:pointer;background:var(--yel);color:#111633}
+.acts .x{background:transparent;color:var(--ink);border-color:var(--line)}
+</style>
+<dialog id="dlg" aria-labelledby="dt">
+  <div class="dh"><span class="tag" id="dtag"></span><h3 id="dt"></h3><div class="ph" id="dph"></div></div>
+  <div class="db">
+    <h4>Qué es y por qué importa</h4><p id="dwhat"></p>
+    <h4>Cómo practicarlo</h4><p id="ddo"></p>
+    <h4>Por dónde empezar</h4><p id="dres"></p>
+    <div class="exp hide" id="dexp"></div>
+    <div class="acts"><button id="dtoggle">Marcar como dominado</button><button class="x" id="dclose">Cerrar</button></div>
+  </div>
+</dialog>
+
+<script>
+{
+const P=[
+{t:"Fundamentos del diseño",w:"Meses 1–2",d:"El vocabulario y los marcos mentales que todo el oficio da por sabidos. Sin esto, las conversaciones con un lead de diseño se te escapan.",n:[
+["Qué hace un game designer","ess","Los roles reales en un estudio: systems, level, combat, narrative, UX, economy, live ops. Saber cuál quieres ser enfoca todo lo demás.","Lee 10 ofertas de game designer (junior, mid, senior) y anota qué piden en común y qué cambia según el rol.","Ofertas en LinkedIn y Work With Indies; GDC Vault: charlas de carrera en diseño."],
+["Marco MDA","ess","Mecánicas → Dinámicas → Estética: cómo las reglas que escribes se convierten en la experiencia que siente el jugador.","Toma tres juegos que conozcas y descompón uno de sus momentos clave en M, D y A.","Paper “MDA: A Formal Approach to Game Design and Game Research” (Hunicke, LeBlanc, Zubek)."],
+["Core loop y loops secundarios","ess","El ciclo de acciones que el jugador repite minuto a minuto, y los ciclos más largos (sesión, semana, meta) que le dan sentido.","Dibuja el core loop, el loop de sesión y el meta loop de cinco juegos distintos, incluidos dos de estrategia móvil.","Deconstructor of Fun (blog y podcast); Game Maker’s Toolkit en YouTube."],
+["Diversión, flow y dificultad","ess","Por qué algo es divertido: aprendizaje de patrones, el canal de flow entre aburrimiento y ansiedad, curvas de dificultad.","Juega un juego nuevo y anota cada vez que te aburres o te frustras; luego explica por qué pasó.","A Theory of Fun (Raph Koster)."],
+["Tipos de jugador y motivación","rec","Modelos para entender qué busca cada jugador: Bartle, Quantic Foundry, teoría de la autodeterminación.","Haz el test de Quantic Foundry, y analiza a qué perfiles le habla cada juego que deconstruyas.","Quantic Foundry (sitio y blog); The Gamer’s Brain (Celia Hodent)."],
+["Las lentes de Schell","ess","Más de cien preguntas para revisar un diseño desde ángulos distintos. Es la caja de herramientas básica del diseñador.","Aplica 10 lentes a un juego que ames y a uno que odies.","The Art of Game Design: A Book of Lenses (Jesse Schell)."],
+["Deconstrucción de juegos","ess","Analizar un juego como lo haría su diseñador: qué decisión tomaron, qué problema resolvía, qué costó.","Una deconstrucción escrita por semana (1–2 páginas). Las mejores irán al portafolio.","Deconstructor of Fun; Game Developer (antes Gamasutra), sección de postmortems."]]},
+{t:"Herramientas del oficio",w:"Meses 2–4",d:"Un diseñador comunica más de lo que crea. Estas herramientas son cómo tus ideas llegan a arte, programación y producción.",n:[
+["Documentación: GDD, one-pager y spec","ess","Escribir documentos que el equipo lea y use: el one-pager que vende la idea y la spec de feature que se puede implementar sin preguntarte.","Escribe una spec completa de una feature de un juego existente como si fueras a pedírsela al equipo.","Charlas de GDC Vault sobre documentación de diseño; plantillas de “feature spec” de estudios."],
+["Hojas de cálculo para diseño","ess","Excel o Sheets es la herramienta número uno del diseñador de sistemas: tablas de balance, curvas de progresión, simulaciones simples.","Construye una tabla de XP por nivel y una tabla de daño/vida para 10 unidades, con fórmulas.","Game Balance (Ian Schreiber y Brenda Romero), capítulos de hojas de cálculo."],
+["Diagramas de flujo y wireframes","ess","Flujos de pantallas, árboles de decisión y wireframes de menús en Figma o Miro.","Haz el flujo completo de pantallas de un juego móvil, desde que se abre hasta la primera compra.","Figma y Miro (plan gratuito)."],
+["Prototipado en papel","rec","Probar reglas en minutos con cartas, dados y papel antes de escribir una línea de código.","Diseña un juego de cartas de 20 minutos y pruébalo con dos personas.","Challenges for Game Designers (Brenda Brathwaite e Ian Schreiber)."],
+["Prototipado en Unreal (Blueprints)","rec","Hacer jugable una idea tú mismo. Un diseñador que prototipa avanza más rápido y convence mejor.","Un prototipo pequeño por mes, de una sola mecánica, con su pregunta de diseño escrita antes.","Documentación oficial de Unreal y Epic Developer Community.","Ya usas Unreal y Blueprints en tus proyectos: aquí el foco es prototipar rápido para responder preguntas de diseño, no terminar el juego."],
+["Unity o Godot","opt","Muchos estudios móviles y de estrategia usan Unity. Basta con poder moverte por el editor y leer un prefab.","Reproduce en Unity el mismo prototipo que hiciste en Unreal.","Unity Learn (gratuito)."],
+["Jira, Confluence y control de versiones","rec","Cómo se organiza el trabajo en un estudio: tickets, wikis de diseño, Perforce o Git para los assets.","Organiza tu proyecto personal en un tablero con tickets de diseño reales.","Documentación de Jira y Perforce.","Como desarrollador ya conoces Git y los flujos con tickets; solo toca adaptarlo al ritmo de un estudio."],
+["C++ para gameplay","rec","Leer y escribir C++ en Unreal: clases, punteros, componentes y valores expuestos al editor. No lo pide cada puesto de diseño, pero te permite construir mecánicas completas.","Pasa a C++ una mecánica que ya tengas en Blueprints y deja sus valores ajustables desde el editor.","Ruta de C++ y Unreal del plan de estudio; serie de C++ de The Cherno."]]},
+{t:"Disciplinas de diseño",w:"Meses 4–7",d:"El corazón técnico del oficio. Un senior domina a fondo una o dos y conoce bien el resto.",n:[
+["Diseño de sistemas y progresión","ess","Recursos, economías internas, árboles de habilidades, curvas de progresión y cómo se conectan entre sí.","Diseña el sistema de progresión completo de un juego pequeño y simúlalo en una hoja de cálculo.","Game Mechanics: Advanced Game Design (Ernest Adams y Joris Dormans); Machinations.io."],
+["Balance y matemáticas de juego","ess","Probabilidad, valor esperado, curvas, costo-beneficio, balance transitivo e intransitivo (piedra-papel-tijera).","Balancea un set de 10 unidades o cartas y demuéstralo con números, no con intuición.","Game Balance (Schreiber y Romero); curso Game Balance Concepts (Schreiber, gratis en línea)."],
+["Toma de decisiones del jugador","ess","Qué hace que una elección sea interesante: información, riesgo, trade-offs, decisiones significativas frente a decisiones obvias.","Toma un juego y clasifica sus 10 decisiones principales en interesantes, obvias o falsas.","Players Making Decisions (Zack Hiwiller); Designing Games (Tynan Sylvester)."],
+["Level design","rec","Blockout, flujo del jugador, guiado visual, pacing, líneas de visión y cómo el espacio enseña sin palabras.","Haz el blockout de tres niveles cortos en Unreal, cada uno enseñando una mecánica sin texto.","Level Up! The Guide to Great Video Game Design (Scott Rogers)."],
+["Combat design y game feel","rec","Respuesta de los controles, feedback, juice, tiempos de animación, hitstop y sonido como parte del diseño.","Toma un ataque básico y hazlo sentir bien solo con feedback (cámara, sonido, partículas).","Game Feel (Steve Swink); charla “Juice it or lose it”.","En Appliance Invasion llevaste el sonido y el game feel: documenta esas decisiones como caso de portafolio."],
+["UX de juegos y onboarding","ess","Tutorial, primeros cinco minutos, HUD, legibilidad, carga cognitiva y accesibilidad.","Rediseña en wireframes el onboarding de un juego que te parezca confuso, y justifica cada cambio.","The Gamer’s Brain (Celia Hodent); Game Accessibility Guidelines (sitio)."],
+["IA desde el lado del diseño","opt","Máquinas de estados y árboles de comportamiento para definir cómo piensan los enemigos, sin programarlos a fondo.","Diseña en un diagrama la IA de un enemigo con cinco estados y sus transiciones.","Documentación de Behavior Trees en Unreal."],
+["Diseño narrativo","opt","Narrativa ambiental, estructura de misiones y cómo la historia apoya a las mecánicas.","Escribe una misión corta donde la mecánica principal cuente parte de la historia.","Charlas de narrativa en GDC Vault."],
+["Multijugador y sistemas sociales","rec","Cooperación, competición, emparejamiento, alianzas y PvP asíncrono: qué cambia cuando el contenido son otras personas, y cómo se previene la toxicidad.","Diseña un sistema de alianzas: roles, metas compartidas, qué pasa cuando alguien se va y cómo podría abusarse de él.","Charlas de diseño multijugador en GDC Vault; Fair Play Alliance (sitio)."]]},
+{t:"Free-to-play y live ops",w:"Meses 7–9",d:"Gran parte de la industria (sobre todo la estrategia en navegador y móvil) vive de juegos como servicio. Aquí se decide quién es senior.",n:[
+["Métricas y KPIs","ess","Retención D1/D7/D30, DAU/MAU, ARPDAU, LTV, conversión, embudos. El diseñador F2P lee datos todos los días.","Toma un juego F2P y propón qué métrica movería cada feature que tiene.","Deconstructor of Fun; GameAnalytics (blog)."],
+["Economía F2P: sources y sinks","ess","Monedas duras y blandas, de dónde sale cada recurso y por dónde se va, inflación, gating por tiempo.","Mapea la economía completa de un juego de estrategia móvil en un diagrama y una hoja de cálculo.","Machinations.io; Free-to-Play: Making Money from Games You Give Away (Will Luton)."],
+["Monetización ética","ess","Ofertas, tiendas, battle pass, suscripciones; dónde está la línea entre valor real y presión al jugador.","Diseña la tienda de un juego pequeño con tres tipos de oferta y justifica cada precio.","Charlas de monetización en GDC Vault."],
+["Live ops, eventos y temporadas","ess","Calendario de eventos, contenido recurrente, temporadas y cómo se mantiene vivo un juego durante años.","Diseña un calendario de eventos de tres meses para un juego existente.","Deconstructor of Fun; postmortems de live ops en GDC Vault."],
+["A/B testing e iteración con datos","rec","Formular hipótesis, diseñar el test, leer resultados y decidir sin engañarte con los números.","Escribe tres hipótesis de A/B test con métrica objetivo y resultado esperado.","Material introductorio de experimentación en producto."],
+["Meta-game y retención a largo plazo","rec","Colecciones, clanes, rankings y lo que hace volver al jugador durante meses.","Compara el meta-game de tres juegos de estrategia y qué loop de retención usa cada uno.","Deconstructor of Fun."],
+["Géneros de estrategia y city builders","rec","Las convenciones del género en el que quieres trabajar: construcción, recursos, investigación, PvP asíncrono.","Juega a fondo tres juegos de estrategia en navegador o móvil y deconstruye uno por completo.","Los juegos mismos, y sus wikis de comunidad."],
+["Regulación y clasificación por edades","rec","Cajas de botín, protección de menores, privacidad y transparencia de precios. Las reglas cambian según el país y condicionan lo que puedes diseñar.","Revisa la tienda de un juego F2P y anota qué habría que cambiar para un público menor de edad.","Sitios de PEGI, USK y ESRB; consulta siempre la norma vigente de cada país."]]},
+{t:"Producción y trabajo en equipo",w:"Meses 8–10",d:"Cómo se hace un juego con 50 o 200 personas. Esto separa a quien diseña solo de quien diseña en un estudio.",n:[
+["Pipeline de producción","ess","Preproducción, vertical slice, alpha, beta, lanzamiento y operación. Qué se espera del diseño en cada fase.","Lee tres postmortems y anota en qué fase se tomó cada decisión de diseño importante.","Postmortems en Game Developer; Blood, Sweat, and Pixels (Jason Schreier)."],
+["Playtesting","ess","Planificar sesiones, observar sin intervenir, encuestas, sesgos, y convertir observaciones en cambios.","Organiza tres playtests de tu prototipo con un guion y un informe de hallazgos.","The Gamer’s Brain (Hodent); guías de playtesting de GDC."],
+["QA y reporte de bugs","rec","Pasos para reproducir, severidad, prioridad, regresiones. Un buen reporte ahorra días al equipo.","Juega una build de un indie en acceso anticipado y reporta cinco bugs bien escritos.","Guías de QA de estudios; ISTQB Foundation (opcional).","Tu experiencia como desarrollador te da ventaja: sabes lo que necesita un programador para reproducir un bug."],
+["Comunicar y defender ideas","ess","Presentar una feature, recibir críticas, negociar alcance con producción y explicar trade-offs.","Graba una presentación de 5 minutos de una feature y revísala como si fueras el lead.","Charlas de GDC sobre comunicación en equipos de diseño."],
+["Trabajo con arte y programación","rec","Escribir pedidos claros a arte, entender costes técnicos y diseñar dentro de lo que el equipo puede construir.","En tu proyecto, escribe cada pedido de arte con referencia, propósito y criterios de aceptación.","Postmortems y entrevistas a leads de diseño."],
+["Agile y Scrum en juegos","opt","Sprints, estimación, backlog y cómo encaja el diseño en ellos.","Corre tu proyecto personal en sprints de dos semanas durante un mes.","Agile Game Development (Clinton Keith)."]]},
+{t:"Portafolio y búsqueda de empleo",w:"Meses 10–12",d:"Lo que demuestra todo lo anterior. Para un puesto senior cuenta más lo que puedes mostrar y explicar que lo que estudiaste.",n:[
+["Portafolio de diseño","ess","Tres a cinco piezas fuertes: un proyecto jugable, una spec, un análisis de economía o balance y una deconstrucción. Cada una con el problema, tu decisión y el resultado.","Monta un sitio de portafolio con páginas de caso, no solo capturas.","Portafolios públicos de diseñadores en ArtStation y sitios personales.","Como desarrollador web puedes construir un portafolio mejor que la media; que el diseño de juego sea el protagonista."],
+["Game jams","rec","La forma más rápida de tener proyectos terminados, trabajar en equipo y practicar decisiones bajo presión.","Una jam cada dos o tres meses, siempre en el rol de diseño.","itch.io (calendario de jams); Global Game Jam.","Ya participaste en la Epic MegaJam con Appliance Invasion: es tu primera pieza de portafolio."],
+["Prueba de diseño (design test)","ess","Casi todos los procesos piden una prueba: diseñar una feature, balancear un sistema o analizar un juego en pocos días.","Haz dos pruebas de práctica con plazo real de 72 horas.","Ejemplos de design tests compartidos por diseñadores en blogs y LinkedIn."],
+["Entrevista de diseño","ess","Hablar de tus decisiones, defender trade-offs y analizar en vivo un juego del estudio.","Prepara la deconstrucción de un juego del estudio al que apliques antes de cada entrevista.","Charlas de GDC sobre contratación de diseñadores."],
+["Networking y comunidad","rec","Mucha contratación en juegos pasa por recomendaciones. Comunidades, conferencias y LinkedIn activos.","Publica una deconstrucción o análisis cada dos semanas en LinkedIn.","GDC, Gamescom, comunidades de Discord de diseño."],
+["Inglés profesional y alemán básico","opt","El inglés es el idioma de trabajo en la mayoría de estudios internacionales; el alemán básico ayuda a vivir en Alemania.","Escribe todos tus documentos de diseño en inglés desde ya.","Cursos de alemán A1–A2."]]}
+];
+const B=[
+["The Art of Game Design","Jesse Schell","Fases 1 y 3. La base de todo."],
+["A Theory of Fun","Raph Koster","Fase 1. Corto y fundamental."],
+["Game Balance","Ian Schreiber y Brenda Romero","Fase 3. Matemáticas y hojas de cálculo."],
+["Game Mechanics: Advanced Game Design","Ernest Adams y Joris Dormans","Fase 3. Sistemas y economías."],
+["Players Making Decisions","Zack Hiwiller","Fase 3. Decisiones interesantes."],
+["The Gamer’s Brain","Celia Hodent","Fases 3 y 5. UX y playtesting."],
+["Free-to-Play","Will Luton","Fase 4. Economía y monetización."],
+["Level Up!","Scott Rogers","Fase 3. Level design práctico."]
+];
+const LBL={ess:"Esencial",rec:"Recomendado",opt:"Opcional"};
+const K="gd-roadmap-v1";
+let done={};try{done=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(done))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const all=[];P.forEach((p,i)=>p.n.forEach((n,j)=>all.push({id:i+"-"+j,p:i,name:n[0],lvl:n[1],what:n[2],how:n[3],res:n[4],exp:n[5]||""})));
+const map=document.getElementById("map");
+map.innerHTML=P.map((p,i)=>`<section class="phase" id="fase-${i+1}"><div class="num">${i+1}</div><div class="ph-head"><h2>${esc(p.t)}</h2><span class="when">${esc(p.w)}</span><p>${esc(p.d)}</p><div class="ph-bar"><div><i id="pb${i}"></i></div><span id="pt${i}"></span></div></div><div class="nodes">${all.filter(n=>n.p===i).map(n=>`<button class="node ${n.lvl}${n.exp?" has":""}" id="n${n.id}" data-id="${n.id}"><span class="t">${esc(n.name)}</span><small>${LBL[n.lvl]}${n.exp?" · ya tienes experiencia":""}</small><span class="ck" aria-hidden="true"></span></button>`).join("")}</div></section>`).join("");
+document.getElementById("shelf").innerHTML=B.map(b=>`<div class="book"><b>${esc(b[0])}</b><span>${esc(b[1])}</span><em>${esc(b[2])}</em></div>`).join("");
+let filter="all";
+function paint(){
+  let c=0;all.forEach(n=>{const el=document.getElementById("n"+n.id),d=!!done[n.id];if(d)c++;el.classList.toggle("done",d);el.setAttribute("aria-label",n.name+", "+LBL[n.lvl]+(d?", dominado":""));el.classList.toggle("hide",(filter==="ess"&&n.lvl!=="ess")||(filter==="todo"&&d))});
+  const pc=Math.round(c/all.length*100);
+  document.getElementById("pct").firstChild.nodeValue=pc+"%";
+  document.getElementById("cnt").textContent=c+" de "+all.length+" temas";
+  document.getElementById("fill").style.width=pc+"%";
+  try{localStorage.setItem("gd-roadmap-sum",JSON.stringify({c,n:all.length}))}catch(e){}
+  P.forEach((p,i)=>{const ns=all.filter(n=>n.p===i),k=ns.filter(n=>done[n.id]).length;document.getElementById("pb"+i).style.width=(k/ns.length*100)+"%";document.getElementById("pt"+i).textContent=k+" de "+ns.length})
+}
+const dlg=document.getElementById("dlg");let cur=null;
+function open(id){cur=all.find(n=>n.id===id);if(!cur)return;
+  document.getElementById("dtag").textContent=LBL[cur.lvl];
+  document.getElementById("dt").textContent=cur.name;
+  document.getElementById("dph").textContent="Fase "+(cur.p+1)+" · "+P[cur.p].t+" · "+P[cur.p].w;
+  document.getElementById("dwhat").textContent=cur.what;
+  document.getElementById("ddo").textContent=cur.how;
+  document.getElementById("dres").textContent=cur.res;
+  const x=document.getElementById("dexp");x.textContent=cur.exp?"Tu punto de partida: "+cur.exp:"";x.classList.toggle("hide",!cur.exp);
+  btn();
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+function btn(){document.getElementById("dtoggle").textContent=done[cur.id]?"Desmarcar":"Marcar como dominado"}
+map.addEventListener("click",e=>{const b=e.target.closest(".node");if(b)open(b.dataset.id)});
+document.getElementById("dtoggle").addEventListener("click",()=>{if(!cur)return;if(done[cur.id])delete done[cur.id];else done[cur.id]=1;save();paint();btn()});
+document.getElementById("dclose").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;document.querySelectorAll(".filters button").forEach(o=>o.setAttribute("aria-pressed",o===b?"true":"false"));paint()}));
+addEventListener("claude:export",e=>e.detail.setRows("#map",all.map(n=>({"Fase":(n.p+1)+". "+P[n.p].t,"Tema":n.name,"Prioridad":LBL[n.lvl],"Qué es":n.what,"Cómo practicarlo":n.how,"Recurso":n.res,"Dominado":done[n.id]?"Sí":"No"}))));
+paint();
+}
+</script>
+</body>
+</html>

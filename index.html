@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruta a game designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#2342d6;color:#fff;font:17px/1.5 Rubik,system-ui,sans-serif;padding:24px;box-sizing:border-box}
+main{max-width:640px;width:100%}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 12px;font-weight:800}
+p{color:#dfe4ff;margin:0 0 28px}
+a{display:block;margin-bottom:14px;padding:18px 20px;border:2.5px solid #111633;border-radius:12px;box-shadow:0 4px 0 #111633;color:#111633;text-decoration:none;font-weight:800;font-size:20px}
+a small{display:block;font-weight:500;font-size:15px;margin-top:4px}
+.n{background:#fff}[hidden]{display:none!important}
+.bk{margin-top:28px;font-size:15px}.bk p{margin:0 0 12px}
+.bk button{font:inherit;font-weight:500;min-height:44px;padding:0 16px;margin:0 8px 8px 0;border-radius:99px;border:2px solid #ffffff66;background:transparent;color:#fff;cursor:pointer}
+:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+.r{background:#ffd23f}.p{background:#ff6b57}
+</style>
+</head>
+<body><main>
+<h1>Ruta a game designer</h1>
+<p>Mapa de lo que hay que aprender y plan de estudio de 12 meses con quizzes y objetivos prácticos.</p>
+<a class="r" href="roadmap.html">Roadmap de game designer<small>44 temas en 6 fases, para marcar a medida que los dominas</small><small id="sr"></small></a>
+<a class="p" href="plan.html">Plan de estudio<small>21 módulos de diseño y C++ con Unreal, videos, quizzes y objetivos</small><small id="sp"></small></a>
+<a class="n" id="next" href="plan.html" hidden>Continuar<small id="nt"></small></a>
+<section class="bk" aria-label="Copia de seguridad">
+<p>Tu progreso vive solo en este navegador. Descarga una copia de vez en cuando, o para seguir en otro equipo.</p>
+<button id="exp">Descargar progreso</button><button id="imp">Restaurar copia</button>
+<input type="file" id="file" accept="application/json,.json" hidden>
+<p id="msg" role="status"></p>
+</section>
+</main>
+<script>
+{
+const KEYS=["gd-roadmap-v1","gd-plan-v1","gd-roadmap-sum","gd-plan-sum"];
+const $=id=>document.getElementById(id);
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const isObj=v=>!!v&&typeof v==="object"&&!Array.isArray(v);
+function paint(){
+  const r=get("gd-roadmap-sum"),p=get("gd-plan-sum");
+  $("sr").textContent=r?r.c+" de "+r.n+" dominados":"";
+  $("sp").textContent=p?p.c+" de "+p.n+" superados":"";
+  $("next").hidden=!(p&&p.next);
+  if(p&&p.next){$("next").href="plan.html#m-"+p.next.id;$("nt").textContent=p.next.t}
+}
+$("exp").addEventListener("click",()=>{
+  const data={};KEYS.forEach(k=>{const v=get(k);if(v)data[k]=v});
+  if(!Object.keys(data).length){$("msg").textContent="Todavía no hay progreso que descargar.";return}
+  const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));
+  a.href=u;a.download="progreso-game-designer-"+new Date().toISOString().slice(0,10)+".json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+  $("msg").textContent="Copia descargada.";
+});
+$("imp").addEventListener("click",()=>$("file").click());
+$("file").addEventListener("change",async e=>{
+  const f=e.target.files[0];e.target.value="";if(!f)return;
+  try{
+    const d=JSON.parse(await f.text()),ks=isObj(d)?KEYS.filter(k=>isObj(d[k])):[];
+    if(!ks.length)throw 0;
+    if(!confirm("Esto reemplaza el progreso guardado en este navegador. ¿Continuar?"))return;
+    KEYS.forEach(k=>localStorage.removeItem(k));
+    ks.forEach(k=>localStorage.setItem(k,JSON.stringify(d[k])));
+    paint();$("msg").textContent="Progreso restaurado.";
+  }catch(err){$("msg").textContent="Ese archivo no es una copia válida. No se cambió nada."}
+});
+addEventListener("pageshow",paint);
+}
+</script>
+</body>
+</html>
