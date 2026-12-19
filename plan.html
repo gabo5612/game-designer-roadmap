@@ -89,6 +89,8 @@ a{color:inherit}
 .in h3{font-size:15px;font-weight:700;margin:18px 0 6px;color:var(--soft)}
 .in ul{margin:0;padding-left:20px}
 .in li{margin:3px 0}
+.steps{margin:0;padding-left:22px}.in .steps>li{margin:0 0 18px}.steps b{font-weight:500;display:block;margin-bottom:8px}.steps::marker,.steps>li::marker{font-weight:700;color:var(--soft)}
+.goal .yt a{background:var(--bg)}.in .help{margin:12px 0 8px;font-size:14px;color:var(--soft)}
 .in p{margin:0;max-width:72ch}
 .yt{display:grid;gap:8px}
 .yt a{display:flex;gap:12px;align-items:center;min-height:44px;padding:8px 12px;border-radius:10px;background:var(--muted);text-decoration:none}
@@ -116,7 +118,7 @@ a{color:inherit}
 <main class="band">
   <div class="wrap">
     <div class="list" id="list"></div>
-    <p class="note">Los enlaces van directo al video o canal; casi todos están en inglés y puedes activar subtítulos. Tus respuestas, notas y objetivos se guardan solo en este navegador: descarga una copia desde la página de inicio para no perderlos o para pasarlos a otro equipo.</p>
+    <p class="note">Cada enlace abre el video en el punto exacto: si indica un tramo, empieza ahí y basta con verlo hasta el minuto señalado. Casi todos están en inglés, con subtítulos disponibles en la mayoría. Tus respuestas, notas y objetivos se guardan solo en este navegador: descarga una copia desde la página de inicio para no perderlos o para pasarlos a otro equipo.</p>
   </div>
 </main>
 
@@ -124,189 +126,239 @@ a{color:inherit}
 {
 const M=[
 {id:"d1",tr:"D",w:"Semanas 1–3",t:"Qué es el diseño de juegos y el marco MDA",
-c:["Roles de diseño en un estudio: systems, level, combat, UX, economy, live ops","Marco MDA: mecánicas, dinámicas y estética","Las lentes de Jesse Schell como método de revisión","Cómo piensa un diseñador frente a un jugador"],
+c:[["Roles de diseño en un estudio: systems, level, combat, UX, economy, live ops",["suhANDk1h40","The Four Types of Video Game Designers","Extra Credits",9],["PMXf0e8n2Oc","+How to Get a Job as a Game Designer","Game Maker's Toolkit",48,218]],
+ ["Marco MDA: mecánicas, dinámicas y estética",["iIOIT3dCy5w","How To Think Like A Game Designer","Game Maker's Toolkit",93,304]],
+ ["Las lentes de Jesse Schell como método de revisión",["Cc2YjcyRoMc","The Lenses of Game Design","Entrevista a Jesse Schell",1125,1521]],
+ ["Cómo piensa un diseñador frente a un jugador",["iIOIT3dCy5w","How To Think Like A Game Designer","Game Maker's Toolkit",304,658]]],
 e:"El diseñador escribe reglas (mecánicas), pero el jugador vive emociones (estética). Entre ambas están las dinámicas: lo que pasa cuando las reglas chocan con personas reales. Entender esta cadena es lo que te permite explicar en una entrevista por qué un cambio de reglas cambia la experiencia.",
-yt:[["Masahiro Sakurai on Creating Games","Canal del creador de Kirby y Smash Bros.","https://www.youtube.com/@sora_sakurai_en"],["Game Maker's Toolkit","Canal de Mark Brown sobre diseño","https://www.youtube.com/@GMTK"],["How To Think Like A Game Designer","Game Maker's Toolkit · 13 min · explica MDA","https://www.youtube.com/watch?v=iIOIT3dCy5w"]],
 q:[["En el marco MDA, ¿qué capa percibe primero el jugador?",["Las mecánicas","Las dinámicas","La estética"],2,"El jugador entra por la experiencia (estética); el diseñador construye desde las mecánicas."],
 ["¿Qué son las dinámicas?",["Las reglas escritas en el documento","El comportamiento que surge cuando las mecánicas se ejecutan con jugadores","Los gráficos y el sonido del juego"],1,"Las dinámicas son lo que emerge en tiempo de juego, como el campeo en un shooter."],
 ["¿De qué se ocupa principalmente un systems designer?",["Economías, progresión y reglas que se conectan","La geometría y el recorrido de los niveles","El guion y los diálogos"],0,"Systems design trata cómo interactúan reglas, recursos y progresión."]],
 g:"Escribe un análisis MDA de una página para tres juegos distintos (uno de acción, uno de estrategia y uno móvil), identificando una mecánica, la dinámica que produce y la emoción que busca."},
 
 {id:"t1",tr:"T",w:"Semanas 1–4",t:"C++ desde cero: cómo funciona el lenguaje",
-c:["Instalar el entorno: Xcode en macOS, o Visual Studio con el workload de C++ para juegos en Windows","Compilador, linker, archivos .h y .cpp","Tipos, variables, operadores, if, bucles y funciones","Depurar con breakpoints y la ventana de variables"],
+c:[["Instalar el entorno: Xcode en macOS, o Visual Studio con el workload de C++ para juegos en Windows",["UywjJKeC0YQ","How to Set Up C++ and Write Code on Xcode (macOS)","ProgrammingKnowledge2",7],["1OsGXuNA5cc","+How to Setup C++ on Windows","The Cherno",9]],
+ ["Compilador, linker, archivos .h y .cpp",["3tIqpEmWMLI","How the C++ Compiler Works","The Cherno",18],["H4s55GgAg0I","How the C++ Linker Works","The Cherno",16],["9RJTQmK0YPI","C++ Header Files","The Cherno",15]],
+ ["Tipos, variables, operadores, if, bucles y funciones",["zB9RI8_wExo","Variables in C++","The Cherno",14],["V9zuox47zr0","Functions in C++","The Cherno",10],["qEgCT87KOfc","Conditions and Branches in C++","The Cherno",24],["_1AwR-un4Hk","Loops in C++","The Cherno",12]],
+ ["Depurar con breakpoints y la ventana de variables",["0ebzPwixrJA","How to DEBUG C++ (en Visual Studio; las ideas valen igual en Xcode)","The Cherno",19]]],
 e:"C++ es compilado: el código se traduce a instrucciones de máquina antes de ejecutarse, a diferencia de JavaScript. Ahí aparecen conceptos nuevos para ti, como headers y linker. Unreal usa C++ porque da control total del rendimiento. Con tu base de programación, este módulo es sobre todo aprender la sintaxis y el modelo de compilación.",
-yt:[["Welcome to C++","The Cherno · primer video de la serie; sigue hasta el 20","https://www.youtube.com/watch?v=18c3MTX0PK0"],["How C++ Works","The Cherno · 20 min","https://www.youtube.com/watch?v=SfGuIVzE_Os"],["How to DEBUG C++ in Visual Studio","The Cherno · 19 min","https://www.youtube.com/watch?v=0ebzPwixrJA"]],
 q:[["¿Qué hace el linker?",["Traduce el código C++ a ensamblador","Une los archivos objeto y resuelve las referencias entre ellos","Ejecuta el programa línea por línea"],1,"El compilador produce archivos objeto; el linker los une en el ejecutable."],
 ["¿Qué suele contener un archivo .h?",["Declaraciones de funciones y clases","Solo la función main","El ejecutable compilado"],0,"Los headers declaran; los .cpp implementan."],
 ["¿Qué valor guarda x en int x = 7 / 2; ?",["3.5","4","3"],2,"La división entre enteros trunca el resultado."]],
 g:"Programa en consola un “adivina el número” y una calculadora de daño con al menos tres funciones propias, sin warnings, y encuentra un error a propósito usando un breakpoint."},
 
 {id:"d2",tr:"D",w:"Semanas 4–6",t:"Core loops, diversión, flow y motivación",
-c:["Core loop, loop de sesión y meta loop","Diversión como aprendizaje de patrones (Raph Koster)","Flow: equilibrio entre desafío y habilidad","Motivaciones del jugador: Bartle y Quantic Foundry"],
+c:[["Core loop, loop de sesión y meta loop",["aDE69s3pp7M","Core Game Loops","Timothy Cain",13],["syGDfzLgzCk","Core Loop & Meta Loop Explained","Loo",26,150]],
+ ["Diversión como aprendizaje de patrones (Raph Koster)",["6sZJYA06z7Y","A Theory of Fun for Game Design","The Game Overanalyser",7]],
+ ["Flow: equilibrio entre desafío y habilidad",["3H8pQyyXxHg","What is FLOW THEORY in game design? (parte 1)","Game Design with Michael",9],["BVqjLDwAnO0","+Taking FLOW Further (parte 2)","Game Design with Michael",6]],
+ ["Motivaciones del jugador: Bartle y Quantic Foundry",["yxpW2ltDNow","Bartle's Taxonomy: What Type of Player are You?","Extra Credits",6],["gxJUPfKtg_Q","A Deep Dive into the 12 Motivations","Quantic Foundry · GDC",80,485]]],
 e:"Todo juego se puede reducir a un ciclo que el jugador repite. Si ese ciclo no es satisfactorio, nada encima lo salva. Los juegos de estrategia como los de InnoGames encadenan un loop corto (construir, recolectar) con uno largo (crecer, competir).",
-yt:[["Core Game Loops","Timothy Cain · 13 min","https://www.youtube.com/watch?v=aDE69s3pp7M"],["What is FLOW THEORY in Game Design? (parte 2)","Game Design with Michael · 6 min","https://www.youtube.com/watch?v=BVqjLDwAnO0"],["Extra Credits","Canal de diseño de juegos","https://www.youtube.com/@extracredits"]],
 q:[["¿Cuándo se produce el estado de flow?",["Cuando el juego es muy fácil","Cuando el desafío está a la altura de la habilidad del jugador","Cuando el jugador gana todo el tiempo"],1,"Si el desafío supera la habilidad, hay ansiedad; si queda por debajo, aburrimiento."],
 ["Según Raph Koster, ¿de dónde viene la diversión?",["De aprender y dominar patrones","De los gráficos realistas","De la cantidad de contenido"],0,"Cuando el patrón ya está dominado, el juego se vuelve aburrido."],
 ["¿Qué es un core loop?",["El menú principal","La secuencia de acciones que el jugador repite constantemente","La historia del juego"],1,"Por ejemplo: explorar, combatir, recoger botín, mejorar."]],
 g:"Diagrama en Miro o Figma el core loop, el loop de sesión y el meta loop de cinco juegos, incluidos dos de estrategia en navegador o móvil."},
 
 {id:"t2",tr:"T",w:"Semanas 5–8",t:"Memoria en C++: punteros, referencias y clases",
-c:["Stack y heap; new y delete","Punteros y referencias; paso por valor y por referencia const","Clases, constructores y destructores","Static, enums y visibilidad"],
+c:[["Stack y heap; new y delete",["wJ1L2nSIV1s","Stack vs Heap Memory in C++","The Cherno",20],["NUZdUSqsCs4","The NEW Keyword in C++","The Cherno",11]],
+ ["Punteros y referencias; paso por valor y por referencia const",["DTxHyVn0ODg","POINTERS in C++","The Cherno",17],["IzoFn3dfsPA","REFERENCES in C++","The Cherno",10],["lj1O_GH7SGs","Should I pass by const reference or by value?","The Cherno",11]],
+ ["Clases, constructores y destructores",["2BP8NhxjrO0","CLASSES in C++","The Cherno",9],["FXhALMsHwEY","Constructors in C++","The Cherno",7],["D8cWquReFqw","Destructors in C++","The Cherno",5]],
+ ["Static, enums y visibilidad",["V-BFlMrBtqQ","Static for Classes and Structs in C++","The Cherno",9],["x55jfOd5PEE","ENUMS in C++","The Cherno",8],["6OVQ8nh3KP0","Visibility in C++","The Cherno",9]]],
 e:"Lo que más diferencia a C++ de los lenguajes web es que tú decides dónde vive cada dato y cuándo muere. En Unreal casi todo se maneja con punteros a objetos, así que entender esto evita la mayoría de crashes que vas a encontrar.",
-yt:[["POINTERS in C++","The Cherno · 17 min","https://www.youtube.com/watch?v=DTxHyVn0ODg"],["REFERENCES in C++","The Cherno · 10 min","https://www.youtube.com/watch?v=IzoFn3dfsPA"],["Stack vs Heap Memory in C++","The Cherno · 20 min","https://www.youtube.com/watch?v=wJ1L2nSIV1s"]],
 q:[["Con int a = 1; int* p = &a; *p = 5; ¿cuánto vale a?",["1","5","Una dirección de memoria"],1,"*p accede al valor al que apunta p, que es a."],
 ["¿Dónde vive un objeto creado con new y hasta cuándo?",["En el stack, hasta que termina la función","En el heap, hasta que se llama a delete","En el disco"],1,"Por eso olvidar delete produce fugas de memoria."],
 ["¿Para qué se pasa un parámetro como const Tipo&?",["Para modificarlo dentro de la función","Para evitar la copia sin permitir modificarlo","Para que sea opcional"],1,"Es la forma habitual de pasar structs y strings grandes."]],
 g:"Crea una clase Character con vida, TakeDamage() e IsDead(); crea tres enemigos en el heap, hazles daño en un bucle y libéralos sin fugas de memoria."},
 
 {id:"d3",tr:"D",w:"Semanas 7–9",t:"Deconstrucción y documentación de diseño",
-c:["Cómo deconstruir un juego: decisiones, problemas y trade-offs","One-pager, GDD y feature spec","Casos borde y criterios de aceptación","Escribir para que programación y arte puedan ejecutar"],
+c:[["Cómo deconstruir un juego: decisiones, problemas y trade-offs",["7VD0K1Sr5u0","Deconstruct, Analyze, and Rebuild","Masahiro Sakurai",3],["6op8eV5OBwE","How to Analyze Game Design","Extra Credits",9]],
+ ["One-pager, GDD y feature spec",["xUo0rL2c_LQ","The easiest game design document","BiteMe Games",105,1031]],
+ ["Casos borde y criterios de aceptación","Para cada regla pregúntate: ¿y si el jugador se desconecta, no tiene recursos, lo hace dos veces o en otro orden? Escribe cada criterio como algo que se pueda comprobar: «Dado que…, cuando…, entonces…»."],
+ ["Escribir para que programación y arte puedan ejecutar",["ohHLUKj3NTk","How To Write Design Docs","Timothy Cain",486,1043]]],
 e:"En un estudio, tu trabajo llega al equipo por escrito. Una spec clara ahorra semanas, y una ambigua las cuesta. Las deconstrucciones escritas son además la pieza de portafolio más fácil de producir y de las que más miran los reclutadores.",
-yt:[["Deconstructor of Fun","Análisis de juegos F2P","https://www.youtube.com/@DeconstructorofFun"],["One Page Design Philosophy","circache · 52 min","https://www.youtube.com/watch?v=E9_wLks1kAg"],["How To Write Design Docs","Timothy Cain · 17 min","https://www.youtube.com/watch?v=ohHLUKj3NTk"]],
 q:[["¿Qué no puede faltar en una feature spec útil?",["Objetivo, reglas, casos borde y criterios de aceptación","Solo el arte conceptual","Una lista de juegos parecidos"],0,"Sin casos borde ni criterios de aceptación, programación tiene que adivinar."],
 ["¿Para qué sirve un one-pager?",["Para documentar cada fórmula del juego","Para alinear o vender la visión del juego en una sola página","Para reportar bugs"],1,"Es la primera herramienta para convencer a un lead o a un publisher."],
 ["En una deconstrucción, ¿qué aporta más valor?",["Describir qué hay en cada pantalla","Explicar por qué se tomó una decisión y qué trade-off implica","Dar una puntuación al juego"],1,"Describir es fácil; explicar decisiones es pensar como diseñador."]],
 g:"Escribe una spec de 3 a 5 páginas de una feature de un juego de estrategia existente (por ejemplo, el sistema de alianzas o gremios), con reglas, casos borde, flujo de pantallas y criterios de aceptación."},
 
 {id:"t3",tr:"T",w:"Semanas 9–12",t:"C++ orientado a objetos y la biblioteca estándar",
-c:["Herencia, funciones virtuales e interfaces","Destructores virtuales","std::vector, std::map y algoritmos básicos","Smart pointers (unique_ptr, shared_ptr) y lambdas"],
+c:[["Herencia, funciones virtuales e interfaces",["X8nYM8wdNRE","Inheritance in C++","The Cherno",8],["oIV2KchSyGQ","Virtual Functions in C++","The Cherno",7],["UWAdd13EfM8","Interfaces in C++ (Pure Virtual Functions)","The Cherno",7]],
+ ["Destructores virtuales",["jELbKhGkEi0","Virtual Destructors in C++","The Cherno",8]],
+ ["std::vector, std::map y algoritmos básicos",["PocJ5jXv8No","Dynamic Arrays in C++ (std::vector)","The Cherno",14],["KiB0vRi2wlc","Maps in C++","The Cherno",0,570],["x0uUKWJzSO4","Sorting in C++","The Cherno",7]],
+ ["Smart pointers (unique_ptr, shared_ptr) y lambdas",["UOB7-B2MfwA","SMART POINTERS in C++","The Cherno",12],["mWgmBBz0y8c","Lambdas in C++","The Cherno",12]]],
 e:"Las mecánicas de un juego son jerarquías de objetos: un enemigo base y variantes que atacan distinto. El polimorfismo es justo eso. Unreal tiene sus propios contenedores (TArray, TMap), pero funcionan con las mismas ideas que la STL.",
-yt:[["Virtual Functions in C++","The Cherno · 7 min","https://www.youtube.com/watch?v=oIV2KchSyGQ"],["SMART POINTERS in C++","The Cherno · 12 min","https://www.youtube.com/watch?v=UOB7-B2MfwA"],["Dynamic Arrays in C++ (std::vector)","The Cherno · 14 min","https://www.youtube.com/watch?v=PocJ5jXv8No"]],
 q:[["¿Qué permite la palabra virtual?",["Que la función sea más rápida","Que se llame a la versión de la clase derivada a través de un puntero a la base","Que la función no pueda sobrescribirse"],1,"Es el polimorfismo en tiempo de ejecución."],
 ["¿Qué hace std::unique_ptr?",["Comparte el objeto entre varios dueños","Tiene un único dueño y libera el objeto al salir de su ámbito","Evita que el objeto se cree"],1,"Así desaparece la necesidad de delete manual."],
 ["Una clase base con métodos virtuales debería tener un destructor…",["virtual","static","privado"],0,"Si no, al borrar por un puntero a la base no se llama al destructor de la derivada."]],
 g:"Haz un combate por turnos en consola: una clase base Unit y tres subclases con Attack() distinto, guardadas en un std::vector<std::unique_ptr<Unit>>, que pelean hasta que queda una."},
 
 {id:"d4",tr:"D",w:"Semanas 12–14",t:"Balance y matemáticas en hojas de cálculo",
-c:["Probabilidad y valor esperado","Curvas: lineal, exponencial, logarítmica","Balance transitivo e intransitivo","Tablas de balance con fórmulas en Excel o Sheets"],
+c:[["Probabilidad y valor esperado",["BH6A5S1HDcU","Expected Value Explained","Jeremy Blitz-Jones",4],["tR-9oXiytsk","A Course About Game Balance","GDC",472,656]],
+ ["Curvas: lineal, exponencial, logarítmica",["0YWRd_EfeHY","Design your game's progression curves","Polatrite",17]],
+ ["Balance transitivo e intransitivo",["tR-9oXiytsk","A Course About Game Balance","GDC",397,472],["e31OSVZF77w","Perfect Imbalance","Extra Credits",7]],
+ ["Tablas de balance con fórmulas en Excel o Sheets",["OAZ3aGYGiEI","Spreadsheeting for Designers: Lesson 1","Greg Hennessey",33]]],
 e:"El balance no se adivina, se calcula y luego se prueba. La hoja de cálculo es la herramienta diaria del diseñador de sistemas: ahí defines costes, daños y curvas, y detectas opciones dominantes antes de que lleguen al juego.",
-yt:[["Spreadsheeting for Designers: Lesson 1","Greg Hennessey · 33 min","https://www.youtube.com/watch?v=OAZ3aGYGiEI"],["The Two Types of Random in Game Design","Game Maker's Toolkit · 19 min","https://www.youtube.com/watch?v=dwI5b-wRLic"],["A Course About Game Balance","GDC · 34 min","https://www.youtube.com/watch?v=tR-9oXiytsk"]],
 q:[["Un ataque hace 20 de daño y acierta el 50% de las veces. ¿Cuál es el daño esperado por ataque?",["10","20","40"],0,"Valor esperado = 20 × 0,5 = 10."],
 ["Piedra, papel o tijera es un ejemplo de balance…",["transitivo","intransitivo","asimétrico"],1,"Cada opción vence a una y pierde contra otra; ninguna es la mejor."],
 ["¿Qué probabilidad hay de sacar al menos un 6 tirando dos dados?",["1/6","1/3","11/36"],2,"1 − (5/6)² = 11/36, un 30,6%."]],
 g:"Construye una hoja con 10 unidades (vida, daño, velocidad, coste) y una fórmula de eficiencia por coste; ajústala hasta que ninguna unidad domine a todas, y explica tu método en media página."},
 
 {id:"t4",tr:"T",w:"Semanas 13–16",t:"Matemáticas de gameplay: vectores y rotaciones",
-c:["Vectores: suma, resta, longitud y normalización","Producto punto: delante o detrás, cono de visión","Producto cruz: izquierda o derecha","Interpolación (lerp) y nociones de rotaciones y cuaterniones"],
+c:[["Vectores: suma, resta, longitud y normalización",["fNk_zzaMoSs","Vectors, Chapter 1","3Blue1Brown",10],["fjOdtSu4Lm4","Math for Game Devs, parte 1: longitud y normalización","Freya Holmér",5354,6724]],
+ ["Producto punto: delante o detrás, cono de visión",["2PrSUK1VrKA","The Dot Product: A Visual Explanation","Freya Holmér",2],["Yf3pNBK-jh4","Dot Product & Normalize in Unreal Engine 5","StruggleMadeSimple",5]],
+ ["Producto cruz: izquierda o derecha",["kz92vvioeng","Vector3.Cross Visualized (en Unity; el concepto es el mismo)","Tarodev",2]],
+ ["Interpolación (lerp) y nociones de rotaciones y cuaterniones",["YJB1QnEmlTs","An In-Depth look at Lerp, Smoothstep, and Shaping Functions","SimonDev",9],["sJcVJEOwLUs","Euler vs Quaternion","Class Outside",9]]],
 e:"Casi toda mecánica es geometría: si el enemigo te ve, hacia dónde salta el jugador, cuánto empuja una explosión. Con producto punto y lerp ya puedes construir la mitad de las mecánicas de un juego de acción.",
-yt:[["Math for Game Devs, parte 1: Numbers, Vectors & Dot Product","Freya Holmér · 4 h, míralo por tramos","https://www.youtube.com/watch?v=fjOdtSu4Lm4"],["The Dot Product: A Visual Explanation","Freya Holmér · 2 min","https://www.youtube.com/watch?v=2PrSUK1VrKA"],["UE Blueprint Fundamentals: Vectors","Ask A Dev · 46 min","https://www.youtube.com/watch?v=68j4XXVw4Eg"]],
 q:[["Con dos vectores normalizados, si su producto punto es mayor que 0…",["Son perpendiculares","Apuntan en direcciones parecidas (menos de 90°)","Apuntan en direcciones opuestas"],1,"Por eso sirve para saber si algo está delante de un personaje."],
 ["¿Qué hace normalizar un vector?",["Lo pone a longitud 1 manteniendo la dirección","Lo pone a cero","Invierte su dirección"],0,"Así puedes multiplicarlo por la velocidad que quieras."],
 ["¿Cuánto vale lerp(0, 10, 0.25)?",["0.25","2.5","7.5"],1,"0 + (10 − 0) × 0,25 = 2,5."]],
 g:"En Unreal, haz un enemigo que detecte al jugador solo dentro de un cono de 60° delante de él usando producto punto, en Blueprint. Programa además en C++ de consola tu propio struct Vec3 con longitud, normalizar y producto punto; en el módulo siguiente lo llevarás a Unreal."},
 
 {id:"d5",tr:"D",w:"Semanas 15–18",t:"Sistemas, progresión y economías",
-c:["Recursos, fuentes (sources) y sumideros (sinks)","Moneda blanda y moneda dura","Curvas de XP y gating","Simulación con Machinations"],
+c:[["Recursos, fuentes (sources) y sumideros (sinks)",["Zrf1cou_yVo","How Video Game Economies are Designed","Game Maker's Toolkit",16]],
+ ["Moneda blanda y moneda dura",["ILv7GzDgteQ","How to Monetize a Mobile Game: Soft vs. Hard Currencies","Creauctopus",60,118],["zJvZbfE8_-4","Mobile Game Economy Design","Creauctopus",12]],
+ ["Curvas de XP y gating",["S5camMoNw-o","Progression Systems: How Good Games Avoid Skinner Boxes","Extra Credits",6],["gDQX3jk5xxc","Leveling Up Progression Systems","Adam Millard",15]],
+ ["Simulación con Machinations",["UiCJQ2nRXXo","Machinations 101","Machinations",170,1055],["UiCJQ2nRXXo","+Machinations 101: conversores y comerciantes","Machinations",1446,2002]]],
 e:"Una economía de juego es un sistema de tuberías: lo que entra, lo que sale y lo que se acumula. Si entra más de lo que sale, los recursos pierden valor. Esto es central en los juegos de estrategia como servicio.",
-yt:[["Machinations 101: Learn the basics","Machinations · 1 h 5 min","https://www.youtube.com/watch?v=UiCJQ2nRXXo"],["How Video Game Economies are Designed","Game Maker's Toolkit · 16 min","https://www.youtube.com/watch?v=Zrf1cou_yVo"],["Progression Systems: How Good Games Avoid Skinner Boxes","Extra Credits · 6 min","https://www.youtube.com/watch?v=S5camMoNw-o"]],
 q:[["¿Qué es un sink en una economía de juego?",["Un mecanismo que retira recursos de la economía","Una tienda con dinero real","Un tipo de enemigo"],0,"Reparaciones, mejoras y costes de construcción son sinks típicos."],
 ["Si durante mucho tiempo las fuentes superan a los sumideros, aparece…",["Deflación","Inflación: los recursos valen cada vez menos","Equilibrio perfecto"],1,"El jugador acumula tanto que las recompensas dejan de motivar."],
 ["¿Para qué se usa una curva de XP exponencial?",["Para que cada nivel cueste más y la progresión dure más","Para que todos los niveles cuesten lo mismo","Para eliminar los niveles"],0,"Mantiene recompensas frecuentes al inicio y alarga el juego después."]],
 g:"Modela en Machinations una economía con dos monedas, tres fuentes y tres sumideros; simula 30 días de juego y ajusta hasta que no haya inflación."},
 
 {id:"t5",tr:"T",w:"Semanas 17–21",t:"Unreal Engine con C++: lo esencial",
-c:["Crear un proyecto C++ y compilar (Live Coding solo existe en Windows; en macOS, cierra el editor y compila desde Xcode o Rider)","Control de versiones: Git con LFS para assets binarios, y qué cambia con Perforce","UCLASS, UPROPERTY y UFUNCTION","AActor frente a UActorComponent; BeginPlay y Tick","Exponer variables y funciones a Blueprints"],
+c:[["Crear un proyecto C++ y compilar (Live Coding solo existe en Windows; en macOS, cierra el editor y compila desde Xcode o Rider)",["HNfpKFER2hI","How to Use C++ in Unreal Engine 5","Gorka Games",18]],
+ ["Control de versiones: Git con LFS para assets binarios, y qué cambia con Perforce",["qboHNzftjBc","How to Set Up Git & GitHub Desktop for Unreal Engine 5","Rambod Dev",5],["1jrA4oCck98","Git vs Perforce","The Savvy Professor",3]],
+ ["UCLASS, UPROPERTY y UFUNCTION",["LsH7gEoYmYY","Expose C++ Variables in Unreal With UPROPERTY","The Game Dev Cave",9],["B9czUTN23SQ","UProperty & UFunction","Ryan Laley",20]],
+ ["AActor frente a UActorComponent; BeginPlay y Tick",["xo0sbSeWKe4","Understanding Components in Unreal Engine","Ali Elzoheiry",28],["lkorF6voAW4","BeginPlay, Tick, EndPlay","Normalish Software",13]],
+ ["Exponer variables y funciones a Blueprints",["6UCG7Iz99U8","Blueprint and C++ Integration","Code With Ro",5],["6485d5Zoc_k","+C++ for Blueprinters","Unreal Engine (oficial)",28]]],
 e:"El flujo profesional en Unreal es: la lógica pesada en C++ y los valores ajustables en Blueprint. Así los diseñadores ajustan sin tocar código. Tú vas a estar en los dos lados, y eso es una ventaja rara en un game designer.",
-yt:[["Unreal Engine 5 C++ Beginners Tutorial: Part 1","Video directo, serie de varias partes","https://www.youtube.com/watch?v=qsB7fxOJzvI"],["Learn Unreal Engine (with C++): Full Course for Beginners","freeCodeCamp · 4 h 43 min","https://www.youtube.com/watch?v=LsNW4FPHuZE"],["C++ Part 2: UProperty & UFunction","Ryan Laley · 20 min","https://www.youtube.com/watch?v=B9czUTN23SQ"],["How to Set Up Git & GitHub Desktop for Unreal Engine 5","Rambod Dev · 5 min","https://www.youtube.com/watch?v=qboHNzftjBc"]],
+h:[["U-BZQuVjugg","How to Create a MOVING PLATFORM with Unreal Engine 5 C++","Keltick's Game Dev",14],["m76bD2qr2I4","C++ Field of View Detection: Dot Product & Line Trace","Lewis Game Dev Lab",6]],
 q:[["¿Qué permite UPROPERTY(EditAnywhere)?",["Editar la variable desde el editor de Unreal","Que la variable sea constante","Ocultar la variable a Blueprints"],0,"Así un diseñador ajusta valores sin recompilar."],
 ["¿Qué hace el especificador BlueprintCallable en una UFUNCTION?",["Hace que la función se ejecute cada frame","Permite llamar la función desde Blueprints","Convierte la función en un evento de red"],1,"Es el puente entre tu C++ y los Blueprints."],
 ["¿Cuál es la diferencia entre un Actor y un ActorComponent?",["No hay diferencia","Un Actor existe en el mundo; un componente añade comportamiento a un actor","Un componente puede existir solo en el mundo"],1,"La vida o el inventario suelen ser componentes."]],
 g:"Crea en C++ un actor de plataforma móvil con velocidad y distancia editables desde el editor; luego haz un Blueprint hijo y cambia sus valores sin tocar el código. Después pasa a C++ el cono de visión que hiciste en Blueprint, con el proyecto en Git."},
 
 {id:"d6",tr:"D",w:"Semanas 19–22",t:"Decisiones interesantes y game feel",
-c:["Qué hace interesante una decisión: riesgo, información y trade-offs","Opciones dominantes y falsas decisiones","Game feel: respuesta, feedback y juice","Hitstop, screenshake, knockback y sonido"],
+c:[["Qué hace interesante una decisión: riesgo, información y trade-offs",["WggIdtrqgKg","Interesting Decisions","Sid Meier · GDC",285,1134]],
+ ["Opciones dominantes y falsas decisiones",["7L8vAGGitr8","How Game Designers Protect Players From Themselves","Game Maker's Toolkit",12],["45PdtGDGhac","The Illusion of Choice","Extra Credits",7]],
+ ["Game feel: respuesta, feedback y juice",["Fy0aCDmgnxg","Juice it or lose it","Martin Jonasson y Petri Purho",16]],
+ ["Hitstop, screenshake, knockback y sonido",["OdVkEOzdCPw","Stop for Big Moments! (hitstop)","Masahiro Sakurai",4],["xkSDw6Z4PKk","10 Ways to Make Combat Feel Better in Unreal Engine","Ali Elzoheiry",9],["AJdEqssNZ-U","+The art of screenshake","Jan Willem Nijman",44]]],
 e:"Sid Meier definió un juego como una serie de decisiones interesantes. Y el game feel es lo que hace que cada decisión se sienta en las manos. Aquí ya tienes experiencia real: el reto es poder explicarlo con vocabulario profesional.",
-yt:[["Sid Meier: Interesting Decisions","Video directo","https://www.youtube.com/watch?v=WggIdtrqgKg"],["Meaningful Choice in Game Level Design (Matthias Worch)","Video directo","https://www.youtube.com/watch?v=BEF4GVNzkUw"],["The Art of Screenshake (Jan Willem Nijman)","Video directo","https://www.youtube.com/watch?v=AJdEqssNZ-U"],["Juice it or lose it","Video directo","https://www.youtube.com/watch?v=Fy0aCDmgnxg"]],
 q:[["¿Cuándo es interesante una decisión?",["Cuando una opción es claramente la mejor","Cuando cada opción tiene ventajas y costes y ninguna domina","Cuando hay muchas opciones"],1,"Sin trade-off no hay decisión real."],
 ["¿Qué es el hitstop?",["Pausar el juego desde el menú","Congelar el juego unos milisegundos al impactar para dar peso al golpe","Un tipo de enemigo"],1,"Es uno de los recursos favoritos de Sakurai."],
 ["¿Qué problema causa una opción dominante?",["Ninguno","Elimina la decisión, porque siempre conviene elegirla","Hace el juego más difícil"],1,"Los jugadores la encuentran rápido y el resto del contenido muere."]],
 g:"Toma un ataque básico en Unreal y aplícale al menos ocho técnicas de juice (hitstop, shake, partículas, sonido, knockback…). Graba un video antes y después y documenta cada decisión."},
 
 {id:"t6",tr:"T",w:"Semanas 22–27",t:"Mecánicas en Unreal C++",
-c:["Enhanced Input y la clase ACharacter","Line traces (disparos hitscan, interacción)","Colisiones: overlap y hit","Daño con ApplyDamage, timers y spawn de actores"],
+c:[["Enhanced Input y la clase ACharacter",["4IbuUT6Tyj8","Unreal Engine C++ Tutorial: Player Movement","Acromata",20],["I-VBDt6O2gM","Enhanced Input System","SudoKid",6]],
+ ["Line traces (disparos hitscan, interacción)",["0yj9Vf1IfCQ","How To Line Trace From A Socket (C++)","Tony Munoz",13]],
+ ["Colisiones: overlap y hit",["9l16RdmJ4KE","How to Create OVERLAP EVENTS in Unreal Engine 5 C++","Keltick's Game Dev",15],["PGhng3ARVS4","OnComponentOverlap vs. OnComponentHit (UE4; el concepto no cambia)","Beardgames",4]],
+ ["Daño con ApplyDamage, timers y spawn de actores",["tel62szwqC4","C++ Health Component: ApplyDamage & OnTakeAnyDamage","Lewis Game Dev Lab",5],["0Z6JC9AQIbU","Timer in C++ for Unreal Engine","Pobato",3],["JnjyTTtVXjE","Spawning Actors in C++ for Unreal Engine","Pobato",3]]],
 e:"Aquí empiezas a crear mecánicas reales: moverse, disparar, golpear, esquivar. El patrón siempre es el mismo: detectar un input, consultar el mundo (trace o colisión), cambiar un estado y dar feedback.",
-yt:[["Unreal Engine C++ Tutorial: Enhanced Input System","SudoKid · 6 min","https://www.youtube.com/watch?v=I-VBDt6O2gM"],["How To Line Trace From A Socket (C++)","Tony Munoz · 13 min","https://www.youtube.com/watch?v=0yj9Vf1IfCQ"],["C++ Fundamentals: FTimerHandle & Timers","Jolly Monster Studio · 26 min","https://www.youtube.com/watch?v=z_iWNEerihY"]],
+h:[["nV_JGMNRGpc","Dodge Roll and Dash Step Movement (Blueprints; pásalo tú a C++)","Cobra Code",11]],
 q:[["¿Para qué sirve un line trace?",["Para lanzar un rayo y detectar qué toca, como en un disparo hitscan","Para dibujar una línea en la interfaz","Para mover al personaje"],0,"También se usa para interactuar con objetos que miras."],
 ["¿Cómo ejecutas algo cada 2 segundos sin usar Tick?",["Con un bucle while","Con GetWorldTimerManager().SetTimer","Con un delay en el constructor"],1,"Los timers son más baratos y ordenados que contar tiempo en Tick."],
 ["¿Qué diferencia hay entre overlap y hit?",["Ninguna","El overlap detecta que dos cosas se solapan sin bloquearse; el hit ocurre al chocar bloqueando","El hit solo existe en 2D"],1,"Un trigger usa overlap; una pared, hit."]],
 g:"Implementa en C++ un dash con cooldown y un disparo hitscan que hace daño a enemigos, con todos los valores (distancia, cooldown, daño) expuestos al editor."},
 
 {id:"d7",tr:"D",w:"Semanas 23–26",t:"Level design, UX y onboarding",
-c:["Blockout, escala y flujo del jugador","Enseñar sin texto: introducir, practicar, combinar, dominar","UX de juegos: HUD, legibilidad y carga cognitiva","Onboarding y primeros cinco minutos","Accesibilidad: subtítulos, daltonismo, tamaño de texto y controles configurables"],
+c:[["Blockout, escala y flujo del jugador",["ZfalgxLtNyI","3 Methods for Blocking Out Level Designs in UE5","WorldofLevelDesign",13]],
+ ["Enseñar sin texto: introducir, practicar, combinar, dominar",["dBmIkEvEBtA","Super Mario 3D World's 4 Step Level Design","Game Maker's Toolkit",5]],
+ ["UX de juegos: HUD, legibilidad y carga cognitiva",["Paf6B1jleCo","The Gamer's Brain, parte 2","Celia Hodent · GDC",760,1427],["4Bv45aPMGyI","The Power of Video Game HUDs","Game Maker's Toolkit",17]],
+ ["Onboarding y primeros cinco minutos",["Paf6B1jleCo","The Gamer's Brain, parte 2","Celia Hodent · GDC",448,760],["fbzhHSexzpY","How I Got My Mom to Play Through Plants vs. Zombies","George Fan · GDC",91,507]],
+ ["Accesibilidad: subtítulos, daltonismo, tamaño de texto y controles configurables",["xrqdU4cZaLw","Colourblindness & Low Vision","Game Maker's Toolkit",14],["Ufe0i26DGiA","Players with Motor Disabilities","Game Maker's Toolkit",10],["4NGe4dzlukc","+Deaf and Hard of Hearing","Game Maker's Toolkit",13]]],
 e:"Los primeros minutos deciden si el jugador se queda. En juegos F2P, la retención del día 1 depende casi por completo del onboarding. El level design y la UX son la misma pregunta: cómo entiende el jugador qué hacer sin que se lo expliques.",
-yt:[["Super Mario 3D World's 4 Step Level Design","Game Maker's Toolkit · 5 min","https://www.youtube.com/watch?v=dBmIkEvEBtA"],["The Gamer's Brain: How Neuroscience and UX Can Impact Design","GDC · 54 min","https://www.youtube.com/watch?v=XIpDLa585ao"],["3 Methods for Blocking Out Level Designs in UE5","WorldofLevelDesign · 13 min","https://www.youtube.com/watch?v=ZfalgxLtNyI"]],
 q:[["¿Qué es un blockout?",["El nivel con el arte final","Geometría simple para probar escala y flujo antes de hacer arte","Una pantalla de carga"],1,"Cambiar un blockout cuesta minutos; cambiar arte final cuesta semanas."],
 ["¿Cuál es la forma clásica de enseñar una mecánica sin texto?",["Un popup largo con instrucciones","Presentarla en un espacio seguro y luego combinarla con riesgo","Ponerla en el último nivel"],1,"Primero se aprende, luego se pone a prueba."],
 ["¿Qué suele provocar una carga cognitiva alta en el onboarding?",["Más retención","Abandono temprano","Más compras"],1,"Demasiada información de golpe hace que el jugador se vaya."]],
 g:"Haz el blockout de tres niveles cortos en Unreal, cada uno enseñando una mecánica sin texto, y pruébalos con tres personas anotando dónde se traban."},
 
 {id:"d8",tr:"D",w:"Semanas 27–32",t:"Free-to-play: métricas, monetización y live ops",
-c:["Retención D1/D7/D30, DAU, ARPDAU, LTV y conversión","Moneda dura, tienda, ofertas y battle pass","Live ops: eventos, temporadas y calendario","A/B testing y decisiones con datos","Meta-game y sistemas sociales: alianzas, rankings y PvP asíncrono","Monetización ética y regulación: cajas de botín, edades y transparencia de precios"],
+c:[["Retención D1/D7/D30, DAU, ARPDAU, LTV y conversión",["r4agOzwKFug","Player Retention breakdown","I_live_casual_game",0,300],["3dUf-UpZdaQ","A/B testing for mobile games: retention, ARPDAU, LTV","CAS AI",11]],
+ ["Moneda dura, tienda, ofertas y battle pass",["ILv7GzDgteQ","How to Monetize a Mobile Game: qué compran los jugadores","Creauctopus",348,643],["6MocG81pJZY","BATTLE PASS Design Secrets","Game Success Guild",13]],
+ ["Live ops: eventos, temporadas y calendario",["hvj86UQRoYk","Live Ops Calendar: How Top Mobile Games Plan Events","Next Level Weekend Podcast",6],["I7755b0nY0I","Beyond Games as a Service with Live Ops","GDC",1250,1899]],
+ ["A/B testing y decisiones con datos",["zDSziX0Oeso","Importance of AB Testing in Games","GameMakers",38,445],["nqGcXOksFGg","The Danger of Data-Driven Game Design","Extra Credits",5]],
+ ["Meta-game y sistemas sociales: alianzas, rankings y PvP asíncrono",["qjlQGdu8zpc","Let's Get SOCIAL: Networks, Friend-Gating & Clans","WesGPT",7]],
+ ["Monetización ética y regulación: cajas de botín, edades y transparencia de precios",["-Uha5c7hJdA","Designing Ethical Lootboxes","Extra Credits",10],["iPPo_I-58kY","Loot Boxes: Legal Pitfalls and Loopholes","GDC",70,693]]],
 e:"Gran parte de la industria, sobre todo la estrategia en navegador y móvil, vive de juegos como servicio. Un diseñador senior en estos estudios habla de métricas tanto como de mecánicas, y propone features que mueven números concretos.",
-yt:[["Deconstructor of Fun","Análisis de juegos F2P","https://www.youtube.com/@DeconstructorofFun"],["It's About Time: System Design for Mobile Free-to-Play","GDC · 26 min","https://www.youtube.com/watch?v=tSyt0alpoyg"],["Beyond Games as a Service with Live Ops","GDC · 51 min","https://www.youtube.com/watch?v=I7755b0nY0I"]],
 q:[["¿Qué mide la retención D7?",["El porcentaje de jugadores que vuelve 7 días después de instalar","El tiempo de juego del día 7","Las compras de la primera semana"],0,"Es una de las métricas que más miran los estudios F2P."],
 ["¿Qué significa ARPDAU?",["Ingreso promedio por usuario activo diario","Retención media por día","Número de anuncios por usuario"],0,"Ingresos del día divididos entre los usuarios activos ese día."],
 ["¿Qué es la moneda dura en un F2P?",["La que se gana jugando en grandes cantidades","La escasa, que se compra principalmente con dinero real","La que solo existe en eventos"],1,"La moneda blanda se gana jugando; la dura es la premium."]],
 g:"Para un juego de estrategia existente, escribe un calendario de live ops de tres meses y una propuesta de tienda con tres tipos de oferta, indicando qué métrica debería mover cada uno."},
 
 {id:"t7",tr:"T",w:"Semanas 28–33",t:"Sistemas de gameplay reutilizables",
-c:["Componentes propios: HealthComponent, InteractComponent","Interfaces de Unreal (UInterface)","Delegates y eventos (BlueprintAssignable)","Data Assets y DataTables para que diseño ajuste valores"],
+c:[["Componentes propios: HealthComponent, InteractComponent",["tel62szwqC4","C++ Health Component Tutorial","Lewis Game Dev Lab",5],["oqz2qsoZRDM","Line Traces for an Interaction System (Blueprints; pásalo tú a C++)","HoneyBellzDev",11]],
+ ["Interfaces de Unreal (UInterface)",["an_UucrmiUE","UE5 C++ Tutorial: C++ Interface","Lötwig Fusel",20]],
+ ["Delegates y eventos (BlueprintAssignable)",["FDc2jUiwFoc","C++ Delegates for Unreal Engine in 5 Minutes!","Pobato",5],["qX1tBA8Q1pY","Unreal C++ Delegates and Event Broadcasting","The Game Dev Cave",18]],
+ ["Data Assets y DataTables para que diseño ajuste valores",["GQyo3q31jTQ","Unreal Engine Data Assets EXPLAINED","The Game Dev Cave",11],["hXZR3udztWE","Unreal Engine 5 Data Tables with C++","Scripted Adventure",5]]],
 e:"La diferencia entre un prototipo y un sistema es la reutilización. Un componente de vida que cualquier actor puede usar, eventos que avisan a la interfaz sin acoplarse, y datos en tablas que un diseñador edita sin abrir C++. Así se trabaja en un estudio.",
-yt:[["Understanding Components in Unreal Engine","Ali Elzoheiry · 28 min","https://www.youtube.com/watch?v=xo0sbSeWKe4"],["UE5 C++ Tutorial: C++ Interface","Lötwig Fusel · 20 min","https://www.youtube.com/watch?v=an_UucrmiUE"],["Unreal C++ Delegates and Event Broadcasting","The Game Dev Cave · 18 min","https://www.youtube.com/watch?v=qX1tBA8Q1pY"]],
 q:[["¿Para qué sirve un delegate multicast?",["Para notificar un evento a muchos oyentes, como OnDeath a la UI y al sonido","Para copiar actores","Para compilar más rápido"],0,"Quien emite el evento no necesita conocer a quien escucha."],
 ["¿Qué ventaja da una DataTable a un diseñador?",["Ajustar valores sin recompilar código","Hacer el juego multijugador","Crear modelos 3D"],0,"Es como una hoja de cálculo dentro de Unreal."],
 ["¿Para qué sirve una interfaz Interactable?",["Para que actores de clases distintas respondan a Interact() sin conocer su tipo","Para crear menús","Para guardar partidas"],0,"Una puerta, un cofre y un NPC pueden implementar la misma interfaz."]],
 g:"Crea un HealthComponent y un InteractComponent reutilizables, guarda los datos de tres armas en una DataTable y haz que la interfaz se actualice mediante un delegate al recibir daño."},
 
 {id:"d9",tr:"D",w:"Semanas 33–37",t:"Producción, playtesting y comunicación",
-c:["Fases: preproducción, vertical slice, alpha, beta, lanzamiento","Playtesting: guion, observación y sesgos","Reportes de bugs útiles","Presentar y defender ideas ante leads","Agile en juegos: sprints, backlog y estimación","Pedidos claros a arte y programación"],
+c:[["Fases: preproducción, vertical slice, alpha, beta, lanzamiento",["IADSh_P05As","Game Production Stages","Timothy Cain",14],["atUsa3BE7t0","Prototyping, Vertical Slices, and Planning a Complex Game","Indie Game Clinic",245,570]],
+ ["Playtesting: guion, observación y sesgos",["6EUeYu0aPn4","Playtesting: Avoiding Evil Data","GDC",367,1248],["b9U1dcUS_-w","HOW TO PLAYTEST!","Brackeys",11]],
+ ["Reportes de bugs útiles",["QlSJCCctsnw","How to Write a Good Bug Report","ClickUp",4]],
+ ["Presentar y defender ideas ante leads",["ofZQrl01yaU","How to pitch games and ideas","Pixel Federation",14]],
+ ["Agile en juegos: sprints, backlog y estimación",["i9FMht-a0oo","Intro to Scrum for Game Development (parte 1)","Sebastian Deterding",11]],
+ ["Pedidos claros a arte y programación",["6b-o_-Xb50E","Designers Are from Saturn, Programmers Are from Uranus","GDC",1136,1540]]],
 e:"Un diseñador senior no solo tiene buenas ideas: sabe cuándo proponerlas, cómo probarlas y cómo convencer al equipo. El playtesting es tu herramienta para ganar discusiones con datos en vez de opiniones.",
-yt:[["Playtesting: Avoiding Evil Data","GDC · 32 min","https://www.youtube.com/watch?v=6EUeYu0aPn4"],["Prototyping, Vertical Slices, and Planning a Complex Game","Indie Game Clinic · 22 min","https://www.youtube.com/watch?v=atUsa3BE7t0"],["Bridging the Gap Between UX Principles and Game Design","GDC · 29 min","https://www.youtube.com/watch?v=73Pqsk74Jc0"]],
 q:[["¿Qué debes hacer durante un playtest?",["Explicarle al jugador cómo se juega","Observar sin ayudar y anotar dónde se traba","Jugar tú para mostrarle"],1,"Si tienes que explicarlo, el juego no lo está explicando."],
 ["¿Qué es un vertical slice?",["Una porción pequeña del juego con calidad final que demuestra la experiencia","El primer boceto en papel","La versión beta completa"],0,"Sirve para validar el juego ante publishers o dirección."],
 ["¿Qué necesita un buen reporte de bug?",["Solo un título","Pasos para reproducir, resultado esperado frente al real, y severidad","Una captura sin texto"],1,"Si el programador no puede reproducirlo, no puede arreglarlo."]],
 g:"Organiza tres playtests de uno de tus prototipos con un guion de preguntas, y escribe un informe con los cinco hallazgos principales priorizados y el cambio que propones para cada uno."},
 
 {id:"t8",tr:"T",w:"Semanas 34–40",t:"IA de enemigos y máquinas de estados",
-c:["Máquinas de estados en C++ con enums","AIController, Behavior Trees y Blackboard","AI Perception: vista y oído","Tareas y servicios de Behavior Tree en C++; introducción al Gameplay Ability System (opcional)"],
+c:[["Máquinas de estados en C++ con enums",["_mksp_i4LaA","UE5 C++ State Machine: Patrol, Alert & Attack","Lewis Game Dev Lab",6]],
+ ["AIController, Behavior Trees y Blackboard",["-t3PbGRazKg","Smart Enemy AI, parte 1","Ali Elzoheiry",693,1385],["-t3PbGRazKg","Smart Enemy AI, parte 1: nodo Selector","Ali Elzoheiry",2545,2638]],
+ ["AI Perception: vista y oído",["gsyZdKYAT_4","Smart Enemy AI, parte 3","Ali Elzoheiry",86,682]],
+ ["Tareas y servicios de Behavior Tree en C++; introducción al Gameplay Ability System (opcional)",["U3QaOQsYyZQ","Create C++ Behavior Tree Tasks and Services","The Game Dev Cave",22],["DHxdVvz3SCo","+Should You Use Unreal's Gameplay Ability System?","Ali Elzoheiry",10]]],
 e:"La IA de un enemigo es diseño puro: qué hace, cuándo cambia de idea y cómo lo lee el jugador. Saber construirla te permite prototipar encuentros completos y hablar el mismo idioma que los programadores de IA.",
-yt:[["Smart Enemy AI, parte 1: Behavior Trees","Ali Elzoheiry · 46 min","https://www.youtube.com/watch?v=-t3PbGRazKg"],["Smart Enemy AI, parte 3: Perception","Ali Elzoheiry · 42 min","https://www.youtube.com/watch?v=gsyZdKYAT_4"],["Should You Use Unreal's Gameplay Ability System?","Ali Elzoheiry · 10 min","https://www.youtube.com/watch?v=DHxdVvz3SCo"]],
 q:[["¿Qué es el Blackboard?",["La memoria de variables que usa el Behavior Tree","Un tipo de material","El editor de niveles"],0,"Guarda datos como el objetivo actual o la última posición vista."],
 ["¿Cómo se comporta un nodo Selector?",["Ejecuta los hijos en orden hasta que uno tenga éxito","Ejecuta todos los hijos siempre","Ejecuta un hijo al azar"],0,"Sirve para elegir la primera acción posible."],
 ["¿Y un nodo Sequence?",["Ejecuta los hijos en orden hasta que uno falle","Ejecuta solo el último hijo","Repite el primer hijo"],0,"Sirve para encadenar pasos: acercarse, apuntar, atacar."]],
 g:"Crea un enemigo que patrulla, persigue al ver al jugador, ataca a corta distancia y huye con poca vida, usando un Behavior Tree con al menos una tarea escrita en C++."},
 
 {id:"d10",tr:"D",w:"Semanas 41–52",t:"Portafolio, design tests y entrevistas",
-c:["Portafolio con 4 a 5 piezas: jugable, spec, balance, deconstrucción","Prueba de diseño (design test) con plazo real","Preparar entrevistas: deconstruir juegos del estudio","Game jams y networking"],
+c:[["Portafolio con 4 a 5 piezas: jugable, spec, balance, deconstrucción",["v6rfZVx6pdE","Ultimate Guide to Crafting a Game Designer Portfolio","Cherry Nugget Games",15],["gh_uqsNakZc","+This PORTFOLIO Got Me HIRED in the GAME INDUSTRY","My GameDev Pal",9]],
+ ["Prueba de diseño (design test) con plazo real",["uUQKbowVsIE","Interviewing For Game Design","GDC",371,905]],
+ ["Preparar entrevistas: deconstruir juegos del estudio",["uUQKbowVsIE","Interviewing For Game Design","GDC",905,1414],["uUQKbowVsIE","Interviewing For Game Design: resumen para candidatos","GDC",1596,1776],["PMXf0e8n2Oc","How to Get a Job as a Game Designer: la entrevista","Game Maker's Toolkit",566,709]],
+ ["Game jams y networking",["WqxgQ9Tao5s","10 Tips For Guaranteed Game Jam Success","Super Studios",9],["PMXf0e8n2Oc","How to Get a Job as a Game Designer: experiencia y contactos","Game Maker's Toolkit",337,508]]],
 e:"Para un puesto de diseño pesa más lo que puedes mostrar y explicar que lo que estudiaste. Cada pieza del portafolio debe contar un problema, tu decisión y el resultado. Todo lo que hiciste en los módulos anteriores es materia prima para esto.",
-yt:[["Ultimate Guide to Crafting a Game Designer Portfolio","Cherry Nugget Games · 15 min","https://www.youtube.com/watch?v=v6rfZVx6pdE"],["Interviewing For Game Design","GDC · 30 min","https://www.youtube.com/watch?v=uUQKbowVsIE"],["How I Won The GMTK Game Jam","JimmyGameDev · 25 min","https://www.youtube.com/watch?v=y1D4DiZhSIo"]],
 q:[["¿Qué debe mostrar cada pieza del portafolio?",["Solo capturas bonitas","El problema, tu decisión y el resultado","La lista de herramientas que usaste"],1,"Los leads quieren ver cómo piensas."],
 ["En un design test de 72 horas, ¿qué es mejor?",["Diseñar el juego completo","Entregar algo acotado y claro, explicando tus supuestos","Pedir más tiempo"],1,"Claridad y criterio valen más que volumen."],
 ["¿Cuál es la mejor preparación para una entrevista en un estudio?",["Memorizar definiciones","Deconstruir a fondo uno de sus juegos y proponer una mejora","Estudiar solo C++"],1,"Demuestra interés real y forma de pensar."]],
 g:"Publica un portafolio con al menos cuatro piezas (un prototipo jugable, una spec, un análisis de balance o economía y una deconstrucción) y completa dos design tests de práctica con plazo de 72 horas."},
 
 {id:"t9",tr:"T",w:"Semanas 41–52",t:"Proyecto final: vertical slice con mecánica propia",
-c:["Diseñar e implementar una mecánica original en C++","Depurar con UE_LOG y el debugger","Medir rendimiento con stat unit y Unreal Insights","Empaquetar el juego y preparar su página en itch.io"],
+c:[["Diseñar e implementar una mecánica original en C++",["j3f8xOv2Tpg","How To Make Your Own Game Mechanics!","Brainless.",16]],
+ ["Depurar con UE_LOG y el debugger",["ZQ_L9Rx9smY","Logging in C++ for Unreal Engine","Pobato",6],["VptrBCXCW3c","All the C++ Commands You Need to Debug in Unreal","Tony Munoz",20]],
+ ["Medir rendimiento con stat unit y Unreal Insights",["nQdsY2a-Fn8","What's Causing my Frame Rate to Drop?","NumenBrothers",6],["5rjm1s-pAMk","Unreal Insights Tutorial (UE 5.5)","Lucian Tranc",7]],
+ ["Empaquetar el juego y preparar su página en itch.io",["-OyVWhP2ekk","Packaging Your Project in Unreal Engine","Unreal Engine (oficial)",5],["_aaU43AmwNE","Uploading Your Game to Itch.io","Odyssey Frontiers",4],["dNnmbjipON0","How to Make your Itch.io Pages BETTER","Xilurus",7]]],
 e:"Este es el cierre de la ruta técnica y la pieza central del portafolio: un juego corto, pulido y jugable, con una mecánica que diseñaste y programaste tú, acompañado del documento que explica tus decisiones.",
-yt:[["Unreal Insights Tutorial (UE 5.5)","Lucian Tranc · 7 min","https://www.youtube.com/watch?v=5rjm1s-pAMk"],["Packaging Your Project in Unreal Engine","Unreal Engine (oficial) · 5 min","https://www.youtube.com/watch?v=-OyVWhP2ekk"],["Uploading Your Game to Itch.io Tutorial 2025","Odyssey Frontiers · 4 min","https://www.youtube.com/watch?v=_aaU43AmwNE"]],
 q:[["¿Para qué sirven stat unit y Unreal Insights?",["Para medir el rendimiento y encontrar cuellos de botella","Para crear materiales","Para traducir el juego"],0,"Te dicen si el problema está en el juego, el render o la GPU."],
 ["¿Qué debe tener un vertical slice para portafolio?",["Muchos niveles sin pulir","Una mecánica pulida, jugable de principio a fin, con su documento de diseño","Solo un video"],1,"Corto y pulido gana a largo y roto."],
 ["¿Para qué sirve UE_LOG?",["Para imprimir mensajes de depuración en el log","Para guardar partidas","Para cargar niveles"],0,"Es el console.log de Unreal."]],
 g:"Publica en itch.io un juego de 5 a 10 minutos con una mecánica original programada en C++, un documento de diseño de una página y un video de 60 segundos."},
 
 {id:"d11",tr:"D",w:"Semanas 10–11",t:"Prototipado rápido: papel, wireframes y Blueprints",
-c:["Un prototipo responde una pregunta de diseño concreta","Prototipos en papel con cartas, dados y fichas","Flujos de pantallas y wireframes en Figma o Miro","Cuándo pasar a Blueprints y cuándo descartar la idea"],
+c:[["Un prototipo responde una pregunta de diseño concreta",["8tHJgtbj6rs","What's the Point of Prototyping?","Game Maker's Toolkit",17]],
+ ["Prototipos en papel con cartas, dados y fichas",["oW5EeDbY88A","How to Paper Prototype Your Video Game","Indie Game Academy",966,1348]],
+ ["Flujos de pantallas y wireframes en Figma o Miro",["cvYhuowazh0","User Flow Diagram Basics","Jesse Showalter",10],["iyrEStiTZh0","Figma Wireframe Tutorial for Beginners","Aliena Cai",6]],
+ ["Cuándo pasar a Blueprints y cuándo descartar la idea",["oW5EeDbY88A","How to Paper Prototype: papel frente a digital","Indie Game Academy",2093,2323],["rDjrOaoHz9s","Fail Faster","Extra Credits",4]]],
 e:"Un prototipo no es una versión pequeña del juego: es un experimento barato. Si escribes la pregunta antes de construir, sabrás cuándo parar y qué aprendiste. El papel permite cambiar una regla en segundos; el motor solo hace falta cuando la pregunta depende de la respuesta de los controles o del tiempo real.",
-yt:[["How to Paper Prototype Your Video Game","Indie Game Academy · 2 h, míralo por tramos","https://www.youtube.com/watch?v=oW5EeDbY88A"],["Building a Paper Prototype For Your Narrative Design","GDC · 30 min","https://www.youtube.com/watch?v=taxcb_5lEI8"],["Figma Wireframe Tutorial for Beginners","Aliena Cai · 6 min","https://www.youtube.com/watch?v=iyrEStiTZh0"]],
 q:[["¿Qué conviene definir antes de construir un prototipo?",["El estilo de arte final","La pregunta de diseño que debe responder","El precio del juego"],1,"Sin pregunta no sabes cuándo el prototipo ha terminado ni qué te enseñó."],
 ["¿Qué se prueba mal en papel?",["Una economía por turnos","Las reglas de un juego de cartas","La sensación de un salto o de un disparo"],2,"El game feel depende del tiempo real y de los controles; eso necesita un motor."],
 ["El prototipo demuestra que la idea no funciona. ¿Qué significa?",["Que cumplió su función y evitó un coste mayor","Que hay que añadirle arte","Que se perdió el tiempo"],0,"Descartar pronto es uno de los resultados más valiosos de prototipar."]],
 g:"Diseña un juego de cartas o fichas de 20 minutos, pruébalo con dos personas y cambia al menos tres reglas entre partidas. Documenta la pregunta inicial, cada cambio y su motivo, y añade el wireframe de las tres pantallas principales que tendría en móvil."},
 
 {id:"d12",tr:"D",w:"Semanas 38–40",t:"Diseño narrativo y de misiones",
-c:["Narrativa ambiental: contar con el espacio","Estructura de una misión: objetivo, complicación, decisión y consecuencia","Disonancia ludonarrativa: cuando mecánica e historia se contradicen","Documentar una misión: flujo, estados, diálogos y fallos"],
+c:[["Narrativa ambiental: contar con el espacio",["RwlnCn2EB9o","How Level Design Can Tell a Story","Game Maker's Toolkit",18]],
+ ["Estructura de una misión: objetivo, complicación, decisión y consecuencia",["Uk_ZDCZ3hFs","What Makes a Good Side Quest?","Next Level Narrative",60,680],["nAkH86__g0o","10 Key Quest Design Lessons from The Witcher 3 and Cyberpunk 2077: consecuencias","GDC",2298,2638]],
+ ["Disonancia ludonarrativa: cuando mecánica e historia se contradicen",["04zaTjuV60A","Ludonarrative Dissonance","Folding Ideas",7]],
+ ["Documentar una misión: flujo, estados, diálogos y fallos",["Gz5MZvNNPSQ","Quest Design 101","Arcane University",448,1465]]],
 e:"Aunque no busques un puesto narrativo, vas a diseñar misiones, eventos y tutoriales que necesitan contexto. La historia de un juego funciona mejor cuando el jugador la hace en lugar de leerla: la mecánica principal debe contar algo por sí misma.",
-yt:[["How Level Design Can Tell a Story","Game Maker's Toolkit · 18 min","https://www.youtube.com/watch?v=RwlnCn2EB9o"],["10 Key Quest Design Lessons from The Witcher 3 and Cyberpunk 2077","GDC · 1 h 3 min","https://www.youtube.com/watch?v=nAkH86__g0o"],["Environment Design as Visual Storytelling","GDC · 53 min","https://www.youtube.com/watch?v=t7VkrExQwSo"]],
 q:[["¿Qué es la narrativa ambiental?",["Un narrador que explica la historia","Contar mediante el espacio, los objetos y su disposición","Los sonidos de la naturaleza"],1,"El jugador deduce lo que pasó a partir de lo que ve."],
 ["¿Qué es la disonancia ludonarrativa?",["Un conflicto entre lo que cuenta la historia y lo que hacen las mecánicas","Un error en los subtítulos","Una historia con varios finales"],0,"Por ejemplo, un héroe presentado como pacífico que elimina a cientos de enemigos."],
 ["¿Qué debe cubrir el documento de una misión además del camino ideal?",["Solo los diálogos","La música de los créditos","Qué pasa si el jugador falla, se va o hace los pasos en otro orden"],2,"Los jugadores rompen el orden previsto; esos casos hay que diseñarlos."]],
@@ -318,16 +370,19 @@ let st={};try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const yt='<svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#ff3b30"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>';
+const mmss=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+const url=v=>"https://www.youtube.com/watch?v="+v[0]+(v.length===5&&v[3]?"&t="+v[3]+"s":"");
+const when=v=>v.length===5?"Ver de "+mmss(v[3])+" a "+mmss(v[4])+" ("+Math.max(1,Math.round((v[4]-v[3])/60))+" min)":"Completo, "+v[3]+" min";
+const vids=a=>`<div class="yt">${a.map(v=>{const o=v[1][0]==="+";return `<a href="${esc(url(v))}" target="_blank" rel="noopener">${yt}<span>${esc(o?v[1].slice(1):v[1])}<small>${o?"Opcional · ":""}${esc(when(v))} · ${esc(v[2])}</small></span></a>`}).join("")}</div>`;
 const TR={D:"Diseño",T:"C++ y Unreal"};
 const mix=a=>{const r=a.map((o,j)=>[o,j]);for(let i=r.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[r[i],r[k]]=[r[k],r[i]]}return r};
 const list=document.getElementById("list");
 list.innerHTML=M.map(m=>`<details class="mod ${m.tr}" id="m-${m.id}"><summary><span class="chip">${TR[m.tr]}</span><span><h2>${esc(m.t)}</h2><span class="wk">${esc(m.w)}</span></span><span class="st" aria-hidden="true"></span></summary><div class="in">
-<h3>Contenido</h3><ul>${m.c.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
-<h3>Explicación</h3><p>${esc(m.e)}</p>
-<h3>Guía de YouTube</h3><div class="yt">${m.yt.map(v=>`<a href="${esc(v[2])}" target="_blank" rel="noopener">${yt}<span>${esc(v[0])}<small>${esc(v[1])}</small></span></a>`).join("")}</div>
+<h3>Por qué importa</h3><p>${esc(m.e)}</p>
+<h3>Contenido, con su video</h3><ol class="steps">${m.c.map(x=>`<li><b>${esc(x[0])}</b>${typeof x[1]==="string"?`<p>${esc(x[1])}</p>`:vids(x.slice(1))}</li>`).join("")}</ol>
 <h3>Quiz</h3>${m.q.map((q,i)=>`<fieldset class="q" id="q-${m.id}-${i}"><legend>${i+1}. ${esc(q[0])}</legend>${mix(q[1]).map(([o,j])=>`<label><input type="radio" name="${m.id}-${i}" id="r-${m.id}-${i}-${j}" value="${j}">${esc(o)}</label>`).join("")}<div class="fb" aria-live="polite"></div></fieldset>`).join("")}
 <div class="qa"><button class="btn" data-check="${m.id}">Comprobar respuestas</button><span class="res" id="res-${m.id}"></span></div>
-<h3>Objetivo práctico</h3><div class="goal"><p>${esc(m.g)}</p><label><input type="checkbox" id="g-${m.id}" data-goal="${m.id}">Objetivo cumplido</label></div>
+<h3>Objetivo práctico</h3><div class="goal"><p>${esc(m.g)}</p>${m.h?`<p class="help">Para guiarte si te atascas:</p>${vids(m.h)}`:""}<label><input type="checkbox" id="g-${m.id}" data-goal="${m.id}">Objetivo cumplido</label></div>
 <h3><label for="n-${m.id}">Notas y enlace a tu entrega</label></h3><textarea class="notes" id="n-${m.id}" data-note="${m.id}" rows="4" placeholder="Qué aprendiste, dudas, enlace al documento o prototipo…"></textarea>
 </div></details>`).join("");
 function restore(){M.forEach(m=>{const s=st[m.id]||{};(s.a||[]).forEach((a,i)=>{if(a!=null){const r=document.getElementById(`r-${m.id}-${i}-${a}`);if(r)r.checked=true}});document.getElementById("g-"+m.id).checked=!!s.g;document.getElementById("n-"+m.id).value=s.n||"";if(s.checked)grade(m,false)})}
@@ -347,7 +402,7 @@ list.addEventListener("click",e=>{const b=e.target.closest("[data-check]");if(b)
 list.addEventListener("input",e=>{const n=e.target.dataset.note;if(n){(st[n]=st[n]||{}).n=e.target.value;save()}});
 list.addEventListener("change",e=>{const g=e.target.dataset.goal;if(g){(st[g]=st[g]||{}).g=e.target.checked;save();paint()}});
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.f;document.querySelectorAll(".tabs button").forEach(o=>o.setAttribute("aria-pressed",o===b?"true":"false"));paint()}));
-addEventListener("claude:export",e=>e.detail.setRows("#list",M.map(m=>({"Semanas":m.w,"Ruta":TR[m.tr],"Módulo":m.t,"Contenido":m.c.join("; "),"Explicación":m.e,"YouTube":m.yt.map(v=>v[0]+": "+v[2]).join(" | "),"Quiz":m.q.map(q=>q[0]+" → "+q[1][q[2]]).join(" | "),"Objetivo":m.g,"Notas":(st[m.id]||{}).n||"","Superado":(st[m.id]||{}).q&&(st[m.id]||{}).g?"Sí":"No"}))));
+addEventListener("claude:export",e=>e.detail.setRows("#list",M.map(m=>({"Semanas":m.w,"Ruta":TR[m.tr],"Módulo":m.t,"Contenido":m.c.map(x=>x[0]).join("; "),"Explicación":m.e,"YouTube":m.c.flatMap(x=>typeof x[1]==="string"?[]:x.slice(1)).map(v=>v[1].replace("+","")+" ("+when(v)+"): "+url(v)).join(" | "),"Quiz":m.q.map(q=>q[0]+" → "+q[1][q[2]]).join(" | "),"Objetivo":m.g,"Notas":(st[m.id]||{}).n||"","Superado":(st[m.id]||{}).q&&(st[m.id]||{}).g?"Sí":"No"}))));
 function jump(){const d=location.hash.startsWith("#m-")&&document.getElementById(location.hash.slice(1));if(d){d.open=true;d.scrollIntoView()}}
 restore();paint();jump();addEventListener("hashchange",jump);
 }

@@ -5,7 +5,7 @@ A 12-month, self-paced study plan for becoming a game designer, with a parallel 
 **Live site:** https://gabo5612.github.io/game-designer-roadmap/
 
 - **Roadmap** (`roadmap.html`): 44 topics in 6 phases, each with what to learn, how to practise it and where to start.
-- **Study plan** (`plan.html`): 21 modules with videos, a self-grading quiz, a practical goal and your own notes.
+- **Study plan** (`plan.html`): 21 modules with a specific video (and the exact section to watch) for each topic, a self-grading quiz, a practical goal and your own notes.
 - **Home** (`index.html`): progress summary, a link to the next pending module, and backup / restore.
 
 ## Your progress
